@@ -1,0 +1,1223 @@
+{
+  "audit": {
+    "raw": 24298,
+    "after_source_exclusions": 12691,
+    "known_site": 11538,
+    "dated": 10506,
+    "deduplicated": 10499,
+    "recognized_head": 2706,
+    "recognized_both": 2522
+  },
+  "sites": {
+    "Girsu": 687,
+    "Umma": 1019,
+    "Puzriš-Dagan": 575,
+    "Nippur": 180,
+    "Ešnunna": 1,
+    "Adab": 8,
+    "Ur": 49,
+    "Susa": 3
+  },
+  "goods": {
+    "sze": 1294,
+    "udu": 386,
+    "kasz": 224,
+    "gu4": 165,
+    "sila4": 126,
+    "ku6": 31,
+    "zu2-lum": 53,
+    "masz2": 77,
+    "ziz2": 42,
+    "ab2": 27,
+    "tug2": 96,
+    "szah2": 1
+  },
+  "role_markers": {
+    "kiszib3": 1394,
+    "giri3": 507,
+    "szu ba-ti": 587,
+    "i3-dab5": 290,
+    "mu-kux(DU)": 84,
+    "ugula": 111,
+    "ba-zi": 253,
+    "ba-an-ti": 80,
+    "zi-ga": 74
+  },
+  "roots": 1488,
+  "primary": {
+    "records": 2522,
+    "groups": 87,
+    "pairs": 35820,
+    "active": 80,
+    "observed": 0.4744946146111536,
+    "expected": 0.35260998994401344,
+    "excess": 0.12188462466714013,
+    "ci": [
+      0.04690574936070751,
+      0.1992220962914164
+    ],
+    "null_mean": 0.35291366864448714,
+    "null_interval": [
+      0.28835699041329904,
+      0.41753382121727534
+    ],
+    "p_upper": 0.0002,
+    "above": 41,
+    "below": 31,
+    "paired_documents": 865,
+    "movable": 2118,
+    "paired_movable": 709,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 8,
+        "active": 8,
+        "observed": 0.375,
+        "expected": 0.37588605500190864,
+        "excess": -0.0008860550019086921,
+        "ci": [
+          -0.33175428061098794,
+          0.36907731496146123
+        ],
+        "null_mean": 0.3781339601253584,
+        "null_interval": [
+          0.08333333333333333,
+          0.6666666666666667
+        ],
+        "p_upper": 0.5418,
+        "above": 3,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 3,
+        "observed": 0.5,
+        "expected": 0.3833333333333333,
+        "excess": 0.11666666666666667,
+        "ci": [
+          0.0,
+          0.35
+        ],
+        "null_mean": 0.38287657531506303,
+        "null_interval": [
+          0.25,
+          0.5
+        ],
+        "p_upper": 0.5316,
+        "above": 1,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 28,
+        "observed": 0.3765054174103676,
+        "expected": 0.1921202607983141,
+        "excess": 0.18438515661205343,
+        "ci": [
+          0.08003081318632446,
+          0.29678498965543665
+        ],
+        "null_mean": 0.19229364399101662,
+        "null_interval": [
+          0.11715998013642286,
+          0.2756576254726327
+        ],
+        "p_upper": 0.0002,
+        "above": 16,
+        "below": 7
+      },
+      "Umma": {
+        "groups": 44,
+        "active": 41,
+        "observed": 0.5536903265061295,
+        "expected": 0.44466272246885125,
+        "excess": 0.10902760403727828,
+        "ci": [
+          0.0007970600851236543,
+          0.2180567443393437
+        ],
+        "null_mean": 0.44478171622881313,
+        "null_interval": [
+          0.3449795567597526,
+          0.5427905585629204
+        ],
+        "p_upper": 0.0148,
+        "above": 21,
+        "below": 19
+      }
+    },
+    "pair_weighted": 0.5286990508096036,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 8,
+      "Nippur": 4,
+      "Puzriš-Dagan": 29,
+      "Umma": 44
+    }
+  },
+  "no_seal_word": {
+    "records": 1545,
+    "groups": 47,
+    "pairs": 8263,
+    "active": 40,
+    "observed": 0.3783276459233268,
+    "expected": 0.25568387676556437,
+    "excess": 0.12264376915776239,
+    "ci": [
+      0.052022633295327234,
+      0.19883321797708844
+    ],
+    "null_mean": 0.25616858650398916,
+    "null_interval": [
+      0.1930521447640193,
+      0.32132564735603986
+    ],
+    "p_upper": 0.0006,
+    "above": 22,
+    "below": 10,
+    "paired_documents": 423,
+    "movable": 1173,
+    "paired_movable": 347,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 1,
+        "active": 0,
+        "observed": 0.0,
+        "expected": 0.0,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.0,
+        "null_interval": [
+          0.0,
+          0.0
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 3,
+        "observed": 0.5,
+        "expected": 0.39285714285714285,
+        "excess": 0.10714285714285715,
+        "ci": [
+          0.0,
+          0.32142857142857145
+        ],
+        "null_mean": 0.39172834566913384,
+        "null_interval": [
+          0.25,
+          0.5
+        ],
+        "p_upper": 0.567,
+        "above": 1,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 27,
+        "observed": 0.41103413009130124,
+        "expected": 0.2419084555380732,
+        "excess": 0.16912567455322816,
+        "ci": [
+          0.06430359140644148,
+          0.28078288054070033
+        ],
+        "null_mean": 0.24255299965608743,
+        "null_interval": [
+          0.16398248156895567,
+          0.33171262348758174
+        ],
+        "p_upper": 0.0004,
+        "above": 16,
+        "below": 7
+      },
+      "Umma": {
+        "groups": 11,
+        "active": 10,
+        "observed": 0.2601281441589656,
+        "expected": 0.22094258417716686,
+        "excess": 0.03918555998179876,
+        "ci": [
+          -0.03308240724414189,
+          0.13156583044621153
+        ],
+        "null_mean": 0.22172483572585625,
+        "null_interval": [
+          0.07616106009194161,
+          0.35274996090553495
+        ],
+        "p_upper": 0.301,
+        "above": 5,
+        "below": 3
+      }
+    },
+    "pair_weighted": 0.3088466658598572,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 1,
+      "Nippur": 4,
+      "Puzriš-Dagan": 29,
+      "Umma": 11
+    }
+  },
+  "no_seal_word_keep_empty": {
+    "records": 2522,
+    "groups": 87,
+    "pairs": 35820,
+    "active": 80,
+    "observed": 0.4860825121257591,
+    "expected": 0.36651150248191783,
+    "excess": 0.11957100964384135,
+    "ci": [
+      0.0429349047957227,
+      0.1977968243837167
+    ],
+    "null_mean": 0.3670957896365188,
+    "null_interval": [
+      0.30268005540261,
+      0.43068273764969744
+    ],
+    "p_upper": 0.0008,
+    "above": 42,
+    "below": 31,
+    "paired_documents": 865,
+    "movable": 2089,
+    "paired_movable": 704,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 8,
+        "active": 8,
+        "observed": 0.375,
+        "expected": 0.3903091319249856,
+        "excess": -0.01530913192498562,
+        "ci": [
+          -0.3556166056166056,
+          0.3661011244852708
+        ],
+        "null_mean": 0.3947706207908248,
+        "null_interval": [
+          0.125,
+          0.7083333333333333
+        ],
+        "p_upper": 0.581,
+        "above": 3,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 3,
+        "observed": 0.5,
+        "expected": 0.3833333333333333,
+        "excess": 0.11666666666666667,
+        "ci": [
+          0.0,
+          0.35
+        ],
+        "null_mean": 0.38437687537507503,
+        "null_interval": [
+          0.25,
+          0.5
+        ],
+        "p_upper": 0.5376,
+        "above": 1,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 28,
+        "observed": 0.4099933985907364,
+        "expected": 0.21798200083584074,
+        "excess": 0.19201139775489567,
+        "ci": [
+          0.08313745014930253,
+          0.3061273648441721
+        ],
+        "null_mean": 0.21741902457602538,
+        "null_interval": [
+          0.13206672123731056,
+          0.31222498782928176
+        ],
+        "p_upper": 0.0004,
+        "above": 17,
+        "below": 7
+      },
+      "Umma": {
+        "groups": 44,
+        "active": 41,
+        "observed": 0.554531136268402,
+        "expected": 0.45248218870350565,
+        "excess": 0.10204894756489637,
+        "ci": [
+          -0.008187776409793776,
+          0.21090576818531
+        ],
+        "null_mean": 0.4531024890419432,
+        "null_interval": [
+          0.3555849578655854,
+          0.5490959726270843
+        ],
+        "p_upper": 0.0196,
+        "above": 21,
+        "below": 19
+      }
+    },
+    "pair_weighted": 0.5391959798994975,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 8,
+      "Nippur": 4,
+      "Puzriš-Dagan": 29,
+      "Umma": 44
+    }
+  },
+  "single_head": {
+    "records": 2287,
+    "groups": 69,
+    "pairs": 24392,
+    "active": 63,
+    "observed": 0.47114781489424945,
+    "expected": 0.38340833575884464,
+    "excess": 0.08773947913540486,
+    "ci": [
+      0.0035470880300594865,
+      0.17218398436556895
+    ],
+    "null_mean": 0.3835368909602142,
+    "null_interval": [
+      0.31088643687291795,
+      0.45775687154472966
+    ],
+    "p_upper": 0.0122,
+    "above": 30,
+    "below": 24,
+    "paired_documents": 679,
+    "movable": 1872,
+    "paired_movable": 506,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 7,
+        "active": 7,
+        "observed": 0.2857142857142857,
+        "expected": 0.40380174993415413,
+        "excess": -0.11808746421986842,
+        "ci": [
+          -0.4146066631780917,
+          0.20785691660256117
+        ],
+        "null_mean": 0.40638603911258436,
+        "null_interval": [
+          0.09523809523809523,
+          0.7142857142857143
+        ],
+        "p_upper": 0.8014,
+        "above": 2,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 3,
+        "observed": 0.5,
+        "expected": 0.3833333333333333,
+        "excess": 0.11666666666666667,
+        "ci": [
+          0.0,
+          0.35
+        ],
+        "null_mean": 0.38332666533306664,
+        "null_interval": [
+          0.25,
+          0.5
+        ],
+        "p_upper": 0.5334,
+        "above": 1,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 19,
+        "active": 18,
+        "observed": 0.31644050092398235,
+        "expected": 0.16883712891242944,
+        "excess": 0.14760337201155296,
+        "ci": [
+          0.022059221994389484,
+          0.28893639687714046
+        ],
+        "null_mean": 0.16843176614169644,
+        "null_interval": [
+          0.103733961586475,
+          0.2582292196271567
+        ],
+        "p_upper": 0.0014,
+        "above": 8,
+        "below": 4
+      },
+      "Umma": {
+        "groups": 37,
+        "active": 35,
+        "observed": 0.5809953975715554,
+        "expected": 0.48344119284193804,
+        "excess": 0.09755420472961736,
+        "ci": [
+          -0.023056570327500307,
+          0.2169354134968915
+        ],
+        "null_mean": 0.48340089147141063,
+        "null_interval": [
+          0.36851098889235945,
+          0.6017303158821803
+        ],
+        "p_upper": 0.053,
+        "above": 19,
+        "below": 15
+      }
+    },
+    "pair_weighted": 0.584986880944572,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 7,
+      "Nippur": 4,
+      "Puzriš-Dagan": 19,
+      "Umma": 37
+    }
+  },
+  "different_family": {
+    "records": 2522,
+    "groups": 44,
+    "pairs": 25731,
+    "active": 42,
+    "observed": 0.44462072483556625,
+    "expected": 0.362037383276615,
+    "excess": 0.08258334155895126,
+    "ci": [
+      -0.018924287065185067,
+      0.18936479299932477
+    ],
+    "null_mean": 0.3624555898177387,
+    "null_interval": [
+      0.2708029964915527,
+      0.4542194331165702
+    ],
+    "p_upper": 0.0422,
+    "above": 17,
+    "below": 19,
+    "paired_documents": 572,
+    "movable": 2118,
+    "paired_movable": 441,
+    "per_site": {
+      "Adab": {
+        "groups": 1,
+        "active": 0,
+        "observed": 1.0,
+        "expected": 1.0,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 1.0,
+        "null_interval": [
+          1.0,
+          1.0
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 5,
+        "active": 5,
+        "observed": 0.4,
+        "expected": 0.3601478467332126,
+        "excess": 0.039852153266787406,
+        "ci": [
+          -0.3291208791208791,
+          0.4137567040006064
+        ],
+        "null_mean": 0.36365273054610925,
+        "null_interval": [
+          0.0,
+          0.7333333333333333
+        ],
+        "p_upper": 0.4656,
+        "above": 2,
+        "below": 3
+      },
+      "Nippur": {
+        "groups": 3,
+        "active": 2,
+        "observed": 0.3333333333333333,
+        "expected": 0.3333333333333333,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.3333333333333333,
+        "null_interval": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 5,
+        "active": 5,
+        "observed": 0.0,
+        "expected": 0.009623417518154358,
+        "excess": -0.009623417518154358,
+        "ci": [
+          -0.02549643339117023,
+          0.0
+        ],
+        "null_mean": 0.009375559322390795,
+        "null_interval": [
+          0.0,
+          0.05
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 2
+      },
+      "Umma": {
+        "groups": 30,
+        "active": 30,
+        "observed": 0.5187770630921639,
+        "expected": 0.4026929514304741,
+        "excess": 0.11608411166168967,
+        "ci": [
+          -0.020298030278933767,
+          0.25535689772606834
+        ],
+        "null_mean": 0.4027634834212667,
+        "null_interval": [
+          0.282007387236294,
+          0.5249821993754772
+        ],
+        "p_upper": 0.0326,
+        "above": 15,
+        "below": 14
+      }
+    },
+    "pair_weighted": 0.609031907038203,
+    "partner_counts": {
+      "Adab": 1,
+      "Girsu": 5,
+      "Nippur": 3,
+      "Puzriš-Dagan": 5,
+      "Umma": 30
+    }
+  },
+  "separate_years": {
+    "records": 2522,
+    "groups": 61,
+    "pairs": 28635,
+    "active": 56,
+    "observed": 0.4396573087969459,
+    "expected": 0.33536988533315765,
+    "excess": 0.10428742346378829,
+    "ci": [
+      0.022888394235458222,
+      0.18928923255566915
+    ],
+    "null_mean": 0.33565059994864926,
+    "null_interval": [
+      0.2621308374600883,
+      0.41148748262092816
+    ],
+    "p_upper": 0.0036,
+    "above": 28,
+    "below": 22,
+    "paired_documents": 788,
+    "movable": 2118,
+    "paired_movable": 650,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 4,
+        "active": 4,
+        "observed": 0.5,
+        "expected": 0.4007342589659663,
+        "excess": 0.09926574103403368,
+        "ci": [
+          -0.3392857142857143,
+          0.5378171963537817
+        ],
+        "null_mean": 0.4048976461959058,
+        "null_interval": [
+          0.08333333333333333,
+          0.75
+        ],
+        "p_upper": 0.372,
+        "above": 2,
+        "below": 2
+      },
+      "Nippur": {
+        "groups": 2,
+        "active": 1,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 19,
+        "active": 19,
+        "observed": 0.27829771110235874,
+        "expected": 0.16016794863829195,
+        "excess": 0.11812976246406684,
+        "ci": [
+          -0.005777147671883874,
+          0.24960821947349282
+        ],
+        "null_mean": 0.16064913575143397,
+        "null_interval": [
+          0.05809113126877543,
+          0.2755654901012223
+        ],
+        "p_upper": 0.0238,
+        "above": 10,
+        "below": 5
+      },
+      "Umma": {
+        "groups": 34,
+        "active": 32,
+        "observed": 0.515630568402026,
+        "expected": 0.4062186748626825,
+        "excess": 0.10941189353934352,
+        "ci": [
+          -0.007669014997174089,
+          0.23345312315423292
+        ],
+        "null_mean": 0.405963600964904,
+        "null_interval": [
+          0.2940109398274929,
+          0.5209255987962352
+        ],
+        "p_upper": 0.0326,
+        "above": 16,
+        "below": 15
+      }
+    },
+    "pair_weighted": 0.5346953029509341,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 4,
+      "Nippur": 2,
+      "Puzriš-Dagan": 19,
+      "Umma": 34
+    }
+  },
+  "publication": {
+    "records": 2522,
+    "groups": 87,
+    "pairs": 35820,
+    "active": 44,
+    "observed": 0.4744946146111536,
+    "expected": 0.4688736517432005,
+    "excess": 0.0056209628679531245,
+    "ci": [
+      -0.03415064164706569,
+      0.044735629190398245
+    ],
+    "null_mean": 0.4691100091515335,
+    "null_interval": [
+      0.4327758161942789,
+      0.5061202759259448
+    ],
+    "p_upper": 0.3902,
+    "above": 19,
+    "below": 15,
+    "paired_documents": 865,
+    "movable": 1061,
+    "paired_movable": 286,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 8,
+        "active": 7,
+        "observed": 0.375,
+        "expected": 0.4371527777777778,
+        "excess": -0.06215277777777778,
+        "ci": [
+          -0.2756944444444444,
+          0.1936342592592593
+        ],
+        "null_mean": 0.43867940254717613,
+        "null_interval": [
+          0.20833333333333331,
+          0.7083333333333333
+        ],
+        "p_upper": 0.7338,
+        "above": 2,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 1,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 19,
+        "observed": 0.3765054174103676,
+        "expected": 0.2980258554912176,
+        "excess": 0.07847956191914994,
+        "ci": [
+          0.025922686793060198,
+          0.13760261976470778
+        ],
+        "null_mean": 0.2979775409733153,
+        "null_interval": [
+          0.23661491733043521,
+          0.3515305189550718
+        ],
+        "p_upper": 0.0006,
+        "above": 11,
+        "below": 2
+      },
+      "Umma": {
+        "groups": 44,
+        "active": 17,
+        "observed": 0.5536903265061295,
+        "expected": 0.5830008106861568,
+        "excess": -0.029310484180027362,
+        "ci": [
+          -0.08065687931568485,
+          0.015329014931078817
+        ],
+        "null_mean": 0.5832224292631786,
+        "null_interval": [
+          0.5405909958676091,
+          0.6227608908121203
+        ],
+        "p_upper": 0.9148,
+        "above": 6,
+        "below": 8
+      }
+    },
+    "pair_weighted": 0.5286990508096036,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 8,
+      "Nippur": 4,
+      "Puzriš-Dagan": 29,
+      "Umma": 44
+    }
+  },
+  "exact_id": {
+    "records": 2522,
+    "groups": 79,
+    "pairs": 34363,
+    "active": 71,
+    "observed": 0.49382567562932744,
+    "expected": 0.3636083197665879,
+    "excess": 0.13021735586273944,
+    "ci": [
+      0.04882739969602678,
+      0.20900070002001653
+    ],
+    "null_mean": 0.3638795906756453,
+    "null_interval": [
+      0.29978918181470904,
+      0.4308154805289455
+    ],
+    "p_upper": 0.0002,
+    "above": 39,
+    "below": 25,
+    "paired_documents": 831,
+    "movable": 2118,
+    "paired_movable": 681,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 8,
+        "active": 8,
+        "observed": 0.375,
+        "expected": 0.37588605500190864,
+        "excess": -0.0008860550019086921,
+        "ci": [
+          -0.3308636675824176,
+          0.37806644363427894
+        ],
+        "null_mean": 0.3781339601253584,
+        "null_interval": [
+          0.08333333333333333,
+          0.6666666666666667
+        ],
+        "p_upper": 0.5418,
+        "above": 3,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 3,
+        "active": 2,
+        "observed": 0.3333333333333333,
+        "expected": 0.3333333333333333,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.3333333333333333,
+        "null_interval": [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 28,
+        "observed": 0.3765054174103676,
+        "expected": 0.1921202607983141,
+        "excess": 0.18438515661205343,
+        "ci": [
+          0.07714742041849229,
+          0.2959242348601485
+        ],
+        "null_mean": 0.19229364399101662,
+        "null_interval": [
+          0.11715998013642286,
+          0.2756576254726327
+        ],
+        "p_upper": 0.0002,
+        "above": 16,
+        "below": 7
+      },
+      "Umma": {
+        "groups": 37,
+        "active": 33,
+        "observed": 0.6241505748598974,
+        "expected": 0.4904454394160559,
+        "excess": 0.13370513544384147,
+        "ci": [
+          0.014682635738082482,
+          0.2506900516956735
+        ],
+        "null_mean": 0.4904027109900981,
+        "null_interval": [
+          0.38104061093261726,
+          0.6004176175326678
+        ],
+        "p_upper": 0.008,
+        "above": 20,
+        "below": 13
+      }
+    },
+    "pair_weighted": 0.5354596513692053,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 8,
+      "Nippur": 3,
+      "Puzriš-Dagan": 29,
+      "Umma": 37
+    }
+  },
+  "physical_format": {
+    "records": 2522,
+    "groups": 87,
+    "pairs": 35820,
+    "active": 80,
+    "observed": 0.4744946146111536,
+    "expected": 0.363580896142208,
+    "excess": 0.11091371846894556,
+    "ci": [
+      0.037191422385129985,
+      0.18590416882031627
+    ],
+    "null_mean": 0.3631735589227387,
+    "null_interval": [
+      0.30061277188163893,
+      0.4259129011998403
+    ],
+    "p_upper": 0.0002,
+    "above": 41,
+    "below": 30,
+    "paired_documents": 865,
+    "movable": 2050,
+    "paired_movable": 703,
+    "per_site": {
+      "Adab": {
+        "groups": 2,
+        "active": 0,
+        "observed": 0.5,
+        "expected": 0.5,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.5,
+        "null_interval": [
+          0.5,
+          0.5
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0
+      },
+      "Girsu": {
+        "groups": 8,
+        "active": 8,
+        "observed": 0.375,
+        "expected": 0.4345959646367863,
+        "excess": -0.05959596463678629,
+        "ci": [
+          -0.34724972497249723,
+          0.26264000896057343
+        ],
+        "null_mean": 0.4357121424284857,
+        "null_interval": [
+          0.16666666666666666,
+          0.75
+        ],
+        "p_upper": 0.7076,
+        "above": 3,
+        "below": 5
+      },
+      "Nippur": {
+        "groups": 4,
+        "active": 3,
+        "observed": 0.5,
+        "expected": 0.39285714285714285,
+        "excess": 0.10714285714285715,
+        "ci": [
+          0.0,
+          0.32142857142857145
+        ],
+        "null_mean": 0.39317863572714545,
+        "null_interval": [
+          0.25,
+          0.5
+        ],
+        "p_upper": 0.5728,
+        "above": 1,
+        "below": 0
+      },
+      "Puzriš-Dagan": {
+        "groups": 29,
+        "active": 28,
+        "observed": 0.3765054174103676,
+        "expected": 0.204823066714727,
+        "excess": 0.17168235069564053,
+        "ci": [
+          0.06290871193014297,
+          0.2916386634628049
+        ],
+        "null_mean": 0.20419632805583587,
+        "null_interval": [
+          0.13331707510643181,
+          0.28391062228242603
+        ],
+        "p_upper": 0.0002,
+        "above": 15,
+        "below": 7
+      },
+      "Umma": {
+        "groups": 44,
+        "active": 41,
+        "observed": 0.5536903265061295,
+        "expected": 0.44644256229823065,
+        "excess": 0.10724776420789885,
+        "ci": [
+          -0.0019067423107941078,
+          0.2169759755769739
+        ],
+        "null_mean": 0.4458180552346037,
+        "null_interval": [
+          0.34508273732527545,
+          0.5459246883509064
+        ],
+        "p_upper": 0.0174,
+        "above": 22,
+        "below": 18
+      }
+    },
+    "pair_weighted": 0.5286990508096036,
+    "partner_counts": {
+      "Adab": 2,
+      "Girsu": 8,
+      "Nippur": 4,
+      "Puzriš-Dagan": 29,
+      "Umma": 44
+    }
+  },
+  "forecast": {
+    "groups": 59,
+    "documents": 683,
+    "with_local_baseline": 2451,
+    "seal": 0.4601565984203134,
+    "local_item": 0.44793798443143773,
+    "ci_gain": [
+      -0.09894480143873338,
+      0.12217929999946822
+    ],
+    "by_document": [
+      0.5495363591996095,
+      0.5298926305514885
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "study195_prior_p": 1422,
+  "study195_base_collections": 263,
+  "catalog_ur3_admin": 106802,
+  "explicit_seal_records": 24298,
+  "n_explicit_prior_docs": 1416,
+  "n_explicit_prior_roots_docs": 8232,
+  "nonexclusive_exclusions": {
+    "uncertain_id": 2595,
+    "study195_root": 8232,
+    "no_seal_lines": 1385,
+    "multiple_seals": 196,
+    "non_tablet": 420,
+    "no_tablet_lines": 1136,
+    "tablet_section_count": 696,
+    "study195_doc": 1416,
+    "multiple_ATF_records": 9
+  },
+  "eligible": 12691,
+  "eligible_roots": 4180,
+  "repeated_roots": 1262,
+  "dated": 11470,
+  "month": 7329,
+  "sha256": {
+    "ur3.tsv": "96aa9a44b0cba1bcf91ca80ea70fa9f0ca7ad758f8c85b10cb27b84431cf352d",
+    "exclude195.txt": "c86cb7fd245edb9c28d13af786755a791b7515494692ed3f9d31aa8e7284aa2c"
+  }
+}
