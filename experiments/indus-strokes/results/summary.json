@@ -1,0 +1,122 @@
+{
+  "all_frequent": {
+    "contexts": 46,
+    "left_hits": 54,
+    "n_complete": 905,
+    "n_partial": 180,
+    "partial_hits": 79,
+    "right_hits": 56,
+    "separate_hits": 74,
+    "separate_partial": 166
+  },
+  "all_methods_answer": {
+    "contexts": 36,
+    "left_hits": 53,
+    "n_complete": 740,
+    "n_partial": 152,
+    "partial_hits": 78,
+    "right_hits": 52,
+    "separate_hits": 74,
+    "separate_partial": 142
+  },
+  "all_other": {
+    "conditional": 109,
+    "fallback": 173,
+    "n": 337,
+    "pooled": 175
+  },
+  "all_target": {
+    "conditional": 87,
+    "fallback": 87,
+    "n": 90,
+    "pooled": 0
+  },
+  "all_unique_gap_contexts": 2696,
+  "complete_520_gap": {
+    "globally_distinct_lines": 36,
+    "hits_033": 38,
+    "sites": {
+      "Dholavira": 2,
+      "Harappa": 9,
+      "Lothal": 1,
+      "Mohenjo-daro": 26
+    }
+  },
+  "complete_interior_tall": {
+    "distinct_local_frames": 52,
+    "signs": {
+      "705": 50,
+      "706": 25
+    },
+    "sites": {
+      "Allahdino": 1,
+      "Chanhu-daro": 1,
+      "Dholavira": 1,
+      "Harappa": 20,
+      "Mohenjo-daro": 52
+    }
+  },
+  "complete_trigrams": 4900,
+  "edition_audit": {
+    "complete_matches": 11,
+    "linked_agreement": 12,
+    "m089_then_m336": 0,
+    "m336_gap_m211": {
+      "M089": 10
+    },
+    "m336_occurrences": 26,
+    "m336_then_m089": 12,
+    "rows": 198,
+    "with_m211": 10
+  },
+  "fair_plus_other": {
+    "conditional": 76,
+    "fallback": 126,
+    "n": 242,
+    "pooled": 131
+  },
+  "fair_plus_target": {
+    "conditional": 71,
+    "fallback": 71,
+    "n": 73,
+    "pooled": 0
+  },
+  "frequent_contexts": 46,
+  "incomplete_520_gap": {
+    "globally_distinct_lines": 8,
+    "hits_033": 8,
+    "sites": {
+      "Chanhu-daro": 1,
+      "Dholavira": 1,
+      "Harappa": 1,
+      "Lothal": 1,
+      "Mohenjo-daro": 4
+    }
+  },
+  "incomplete_interior_tall": {
+    "distinct_local_frames": 12,
+    "signs": {
+      "705": 12,
+      "706": 3
+    },
+    "sites": {
+      "Chanhu-daro": 2,
+      "Dholavira": 1,
+      "Harappa": 4,
+      "Lothal": 1,
+      "Mohenjo-daro": 7
+    }
+  },
+  "partial_trigrams": 969,
+  "unanimous": {
+    "contexts": 6,
+    "left_hits": 19,
+    "n_complete": 100,
+    "n_partial": 22,
+    "partial_hits": 22,
+    "right_hits": 22,
+    "separate_hits": 21,
+    "separate_partial": 21
+  },
+  "unknown_gaps_520": 0
+}

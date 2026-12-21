@@ -1,0 +1,5 @@
+match,strata,before_705_706_hits,before_705_706_total,before_other_hits,before_other_total,expected_at_control_rate
+layout,24,55,55,3,86,2.5
+layout_plus_left,2,2,2,0,2,0.0
+layout_plus_right,1,1,1,0,1,0.0
+layout_plus_both,0,0,0,0,0,0.0

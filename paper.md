@@ -2,6 +2,8 @@
 
 **Exploratory research note · 20 December 2026 · Version 0.1 · Not peer-reviewed**
 
+> **Version 0.3 companion research.** [Administrative wording across two Ur III archives](experiments/seals/README.md) examines whether a seal predicts a recurring procedure when the product changes. The association varied by archive. [The Indus study](experiments/indus-strokes/README.md) tests the boundaries of an already known three-sign sequence. Neither investigation assigns an Indus lexical meaning.
+
 > **Follow-up in version 0.2.** The original development note is preserved below. The [new experiment](experiments/context-transfer/README.md) found that simple sign frequency outperformed the transferred context model in Maya and Linear B. A narrower within-Akkadian test reached 58.7% concordance on new royal inscriptions, with a 95% interval of 54.8–62.5%. It distinguishes two uses of a sign without identifying a word. See the linked report for the failed initial tests, the model change and the fresh evaluation.
 
 ## Abstract
