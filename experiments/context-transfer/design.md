@@ -1,0 +1,21 @@
+# Analysis plan • Context transfer, 20 December 2026
+
+This time-stamped development plan precedes the cross-tradition scores. We inspected available labels, class counts and the earlier within-Maya pilot. The same Maya catalogue has been studied before. We have no independent steward or unused prospective gold set. This is an exploratory experiment.
+
+## Primary question
+
+Can sign usage distinguish catalogue word signs (1) from sound signs (0) across writing traditions? The first test trains on earlier Egyptian TLA sentence records and scores TWKM Maya artifact links. The second holds out Linear B tablets, using the same Egyptian source. The comparison is deliberately difficult. Text units, administrative tablets and artifact links have different scales, subject matter and editorial practices. Replication requires the same direction in both. We will also show reciprocal and pooled transfers and other corpora as sensitivities wherever usable data are obtained. Do not split a writing tradition between training and test.
+
+## Eligibility and masking
+
+Build a binary sign by unit matrix for each corpus. Deduplicate Egyptian glyph sequences after filtering to base Unicode Egyptian glyphs. Merge Maya variants by sign and union artifact IDs. Merge or remove repeated editions of a tablet as supported by source IDs. Include only signs observed on at least one unit and with a single documented role, using the same catalogue definitions as the geometry pilot for Egypt and Maya. Include unlabeled and mixed signs when computing graph statistics, where identifiable. Exclude from role scoring unknown and mixed functions, including numeric Maya signs. Linear B uses unambiguous ideograms and syllables. No translations, sign name, text ID, codepoint, image, subject tag or script-specific embedding goes into the context predictors. Use only unordered membership of a sign in a unit. A separate shape comparison on matched signs uses the existing pilot's image features.
+
+## Model and controls
+
+Normalize each feature by its within-corpus percentile, including observable unlabeled signs. This uses an unlabeled target corpus. Fit a fixed linear ridge score with class and source balancing, zero-centered labels of -1 and +1 and penalty 0.1 against weighted mean squared error. Predict logograms with positive scores. Compare to a constant, a simple rarity rule, source-fitted document frequency, frequency plus unit size statistics, and a full context model adding sign co-occurrence statistics. Include distinct neighbors, partner concentration, maximum partner share, partner prevalence and absolute sign correlation. Test other features only as sensitivity analyses.
+
+Primary metric is the gain in macro-average precision (macro-AP) of full context over source-fitted frequency. Also compare with rarity and the size control. Report both class APs, balanced accuracy and AUROC. Use paired 95% bootstrap intervals grouped where possible by alternate sign families or shared reading, 2,000 draws conditional on the fitted models. Check dependence on sources with 999 source-label permutations within corpus. Stress-test the specific contribution of graph structure using target randomizations preserving each sign's document frequency and each document's sign count. Add a control preserving sign frequency strata in source label shuffles. Report high-support signs (at least five units) separately. Require improvement over frequency with interval above zero on both primary targets, and evidence against degree-preserving controls, before arguing for a portable contextual effect. Report successes and failures on the same terms.
+
+## Secondary questions
+
+Test broad meaning more directly within logograms using verbs or states (English gloss beginning with “to ”) versus other glossed logograms. Test numerals versus other documented signs if labels permit. Treat these as exploratory, harmonization-sensitive tests. Record denominators and exclusions. Use matched shape and combined models where images and secure joins are available. New datasets, annotation or feature choices after outcomes must be called out. No testing on Indus as if it had known ground truth, and no claims of recovering specific readings.
