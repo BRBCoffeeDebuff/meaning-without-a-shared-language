@@ -7,11 +7,12 @@ Imagine a label on an ancient container. Even if we cannot read the language, we
 
 We investigate whether functional and broad conceptual information can transfer between ancient writing traditions with no established shared linguistic ancestry, using sign structure, context and independent knowledge of the objects on which inscriptions appear. This builds on comparative classifier research, cross-language semantic maps, visual lexical induction and computational decipherment. It is not a claim that ancient scripts share a language or that the Indus script has been deciphered.
 
-**Status: v0.1 research note, exploratory; not peer-reviewed.** Snapshot: 20 December 2026. This repository exposes original aggregate development results and an evaluation design for a stronger test. It does not contain a completed blind independent-script benchmark or a trained translation system.
+**Status: v0.1 research note, exploratory; not peer-reviewed.** Snapshot: 20 December 2026. This repository exposes original aggregate development results and an evaluation design for a stronger test. The new geometry pilot below tests held-out scripts, but this is not a completed, independently blinded occurrence-level benchmark or a trained translation system.
 
 - [Plain-language research paper](paper.md)
 - [Literature and annotated bibliography](sources.md) · [BibTeX](references.bib)
 - [Prospective benchmark protocol](benchmark.md)
+- [New: independent-script geometry pilot and within-Maya context test](experiments/geometry-pilot/README.md) — actual held-out tests, including negative and inconclusive results
 - [Data, provenance, and reproducibility limitations](data/README.md)
 - [All 184 linked test-result summaries from studies 160–193](data/result-index.csv)
 - [Measurement transfer: 36 aggregate rows](data/study193-transfer.csv)

@@ -1,0 +1,739 @@
+{
+  "exploratory": true,
+  "seed": 2026,
+  "hashes": {
+    "graphs.parquet": "23a650101b97eb18cf3479c0b50e919e1c1d4ddd148f9a85e8c17b4bf0ee1647",
+    "signs.parquet": "eae8b41977ca299a5f7acc0274cfe76b5fd487ef69bf6b0f76b7af36de18a83f",
+    "egyptian-functions.tsv": "e3706302c133e033f06f781eba296e5f4ffcc21e721c1f15097d7c87f02686f1",
+    "decipherments.parquet": "00a4a40d9282003f5d72db38ce32f036223291e22ad758395ae60c12c935c2eb",
+    "NotoSansEgyptianHieroglyphs-Regular.ttf": "ad50e535500acc88b9582c648cc84ca9a4679c1810a426aa85b7ba8bada8af15",
+    "NotoSansLinearB-Regular.ttf": "15faf3ff9b5d0343edb7ed4e55b2c9f5ba907473197d65f0739dc3a34d9bf334",
+    "NotoSansCuneiform-Regular.ttf": "1138815fabc470753e09876c6deeb4a006219b756e6b2d9bfe0e91aa4bcc21e1"
+  },
+  "results": [
+    {
+      "task": "numeric",
+      "sources": [
+        "LinearB",
+        "Cuneiform"
+      ],
+      "target": "Maya",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "0": 162,
+          "1": 45
+        },
+        "Cuneiform": {
+          "0": 857,
+          "1": 111
+        }
+      },
+      "target_counts": {
+        "0": 586,
+        "1": 5
+      },
+      "target_groups": 591,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.5018523034471424,
+        "balanced_accuracy": 0.6146757679180888,
+        "macro_f1": 0.4707846120408607,
+        "confusion": [
+          [
+            486,
+            100
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "class_ap": {
+          "0": 0.9878026165607758,
+          "1": 0.01590199033350884
+        },
+        "auroc": 0.44129692832764505
+      },
+      "complexity": {
+        "macro_ap": 0.4974521750303595,
+        "balanced_accuracy": 0.3643344709897611,
+        "macro_f1": 0.4194499017681729,
+        "confusion": [
+          [
+            427,
+            159
+          ],
+          [
+            5,
+            0
+          ]
+        ],
+        "class_ap": {
+          "0": 0.9880186136781857,
+          "1": 0.006885736382533263
+        },
+        "auroc": 0.3051194539249147
+      },
+      "geometry_macro_ap_ci": [
+        0.49261377840731924,
+        0.5289582546273519
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.0021698588250873563,
+        0.027530165208638865
+      ],
+      "shuffle_p": 0.555,
+      "shuffled_macro_ap_mean": 0.5154404909340738,
+      "shuffled_macro_ap_95": 0.598207721394309,
+      "bootstrap_draws": 996
+    },
+    {
+      "task": "numeric",
+      "sources": [
+        "LinearB",
+        "Cuneiform"
+      ],
+      "target": "Egyptian",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "0": 162,
+          "1": 45
+        },
+        "Cuneiform": {
+          "0": 857,
+          "1": 111
+        }
+      },
+      "target_counts": {
+        "0": 287,
+        "1": 23
+      },
+      "target_groups": 291,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.5977469904468203,
+        "balanced_accuracy": 0.6173307074685654,
+        "macro_f1": 0.608421052631579,
+        "confusion": [
+          [
+            267,
+            20
+          ],
+          [
+            16,
+            7
+          ]
+        ],
+        "class_ap": {
+          "0": 0.9346147512432752,
+          "1": 0.2608792296503654
+        },
+        "auroc": 0.6217239812149674
+      },
+      "complexity": {
+        "macro_ap": 0.8082056965954265,
+        "balanced_accuracy": 0.7956370246932283,
+        "macro_f1": 0.8212226066897347,
+        "confusion": [
+          [
+            282,
+            5
+          ],
+          [
+            9,
+            14
+          ]
+        ],
+        "class_ap": {
+          "0": 0.9563000420920043,
+          "1": 0.6601113510988487
+        },
+        "auroc": 0.8007877594303894
+      },
+      "geometry_macro_ap_ci": [
+        0.5138258871893667,
+        0.7469018551574359
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.320259532262441,
+        -0.04376006204792419
+      ],
+      "shuffle_p": 0.175,
+      "shuffled_macro_ap_mean": 0.536280019479786,
+      "shuffled_macro_ap_95": 0.7083561135746077,
+      "bootstrap_draws": 1000
+    },
+    {
+      "task": "role",
+      "sources": [
+        "LinearB",
+        "Egyptian"
+      ],
+      "target": "Maya",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "0": 74,
+          "1": 88
+        },
+        "Egyptian": {
+          "1": 331,
+          "0": 266
+        }
+      },
+      "target_counts": {
+        "1": 384,
+        "0": 171
+      },
+      "target_groups": 555,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.5749875143005089,
+        "balanced_accuracy": 0.5155564692982456,
+        "macro_f1": 0.46521132376395535,
+        "confusion": [
+          [
+            12,
+            159
+          ],
+          [
+            15,
+            369
+          ]
+        ],
+        "class_ap": {
+          "0": 0.39655130513212905,
+          "1": 0.7534237234688888
+        },
+        "auroc": 0.6013797514619883
+      },
+      "complexity": {
+        "macro_ap": 0.5825608570486127,
+        "balanced_accuracy": 0.5116502192982456,
+        "macro_f1": 0.46234175656371607,
+        "confusion": [
+          [
+            12,
+            159
+          ],
+          [
+            18,
+            366
+          ]
+        ],
+        "class_ap": {
+          "0": 0.3963978696686683,
+          "1": 0.768723844428557
+        },
+        "auroc": 0.627467105263158
+      },
+      "geometry_macro_ap_ci": [
+        0.5401254865882129,
+        0.6200966013339834
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.04109375529293515,
+        0.024923211711163816
+      ],
+      "shuffle_p": 0.01,
+      "shuffled_macro_ap_mean": 0.506531661575682,
+      "shuffled_macro_ap_95": 0.5616690941161832,
+      "bootstrap_draws": 1000
+    },
+    {
+      "task": "role",
+      "sources": [
+        "LinearB",
+        "Maya"
+      ],
+      "target": "Egyptian",
+      "classes": [
+        "0",
+        "1"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "0": 74,
+          "1": 88
+        },
+        "Maya": {
+          "1": 384,
+          "0": 171
+        }
+      },
+      "target_counts": {
+        "1": 331,
+        "0": 266
+      },
+      "target_groups": 554,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.5283894576972089,
+        "balanced_accuracy": 0.5278036480930423,
+        "macro_f1": 0.49539128914968783,
+        "confusion": [
+          [
+            194,
+            72
+          ],
+          [
+            223,
+            108
+          ]
+        ],
+        "class_ap": {
+          "0": 0.45930328153593153,
+          "1": 0.5974756338584862
+        },
+        "auroc": 0.5171046952729255
+      },
+      "complexity": {
+        "macro_ap": 0.5284966852576463,
+        "balanced_accuracy": 0.49779092746973175,
+        "macro_f1": 0.4263063063063063,
+        "confusion": [
+          [
+            215,
+            51
+          ],
+          [
+            269,
+            62
+          ]
+        ],
+        "class_ap": {
+          "0": 0.4921266939218088,
+          "1": 0.5648666765934838
+        },
+        "auroc": 0.5201258433091793
+      },
+      "geometry_macro_ap_ci": [
+        0.4914013784866471,
+        0.5727917627632348
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.03365371423410628,
+        0.02853471134992486
+      ],
+      "shuffle_p": 0.28,
+      "shuffled_macro_ap_mean": 0.5102781697784149,
+      "shuffled_macro_ap_95": 0.5697298610184756,
+      "bootstrap_draws": 1000
+    },
+    {
+      "task": "animate",
+      "sources": [
+        "LinearB",
+        "Egyptian"
+      ],
+      "target": "Maya",
+      "classes": [
+        "animate",
+        "inanimate"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "animate": 14,
+          "inanimate": 17
+        },
+        "Egyptian": {
+          "animate": 9,
+          "inanimate": 12
+        }
+      },
+      "target_counts": {
+        "animate": 30,
+        "inanimate": 13
+      },
+      "target_groups": 43,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.6212717266593527,
+        "balanced_accuracy": 0.5051282051282051,
+        "macro_f1": 0.4625,
+        "confusion": [
+          [
+            28,
+            2
+          ],
+          [
+            12,
+            1
+          ]
+        ],
+        "class_ap": {
+          "animate": 0.7517602235405876,
+          "inanimate": 0.49078322977811784
+        },
+        "auroc": 0.658974358974359
+      },
+      "complexity": {
+        "macro_ap": 0.5602120483220552,
+        "balanced_accuracy": 0.6205128205128205,
+        "macro_f1": 0.6284367635506677,
+        "confusion": [
+          [
+            28,
+            2
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "class_ap": {
+          "animate": 0.6839999244118525,
+          "inanimate": 0.4364241722322577
+        },
+        "auroc": 0.5128205128205129
+      },
+      "geometry_macro_ap_ci": [
+        0.5080108847934744,
+        0.8248019464543417
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.07572768688153059,
+        0.20396712634377448
+      ],
+      "shuffle_p": 0.145,
+      "shuffled_macro_ap_mean": 0.5407182373574787,
+      "shuffled_macro_ap_95": 0.6620935496955563,
+      "bootstrap_draws": 1000
+    },
+    {
+      "task": "category",
+      "sources": [
+        "LinearB",
+        "Egyptian"
+      ],
+      "target": "Maya",
+      "classes": [
+        "animal",
+        "artifact",
+        "human",
+        "plant_food"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "human": 2,
+          "animal": 12,
+          "plant_food": 8,
+          "artifact": 9
+        },
+        "Egyptian": {
+          "human": 7,
+          "plant_food": 6,
+          "animal": 2,
+          "artifact": 6
+        }
+      },
+      "target_counts": {
+        "animal": 16,
+        "human": 14,
+        "artifact": 12,
+        "plant_food": 1
+      },
+      "target_groups": 43,
+      "prior_macro_ap": 0.25,
+      "geometry": {
+        "macro_ap": 0.34956972740139103,
+        "balanced_accuracy": 0.2552083333333333,
+        "macro_f1": 0.17207792207792205,
+        "confusion": [
+          [
+            15,
+            0,
+            1,
+            0
+          ],
+          [
+            11,
+            1,
+            0,
+            0
+          ],
+          [
+            12,
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "class_ap": {
+          "animal": 0.529326058601655,
+          "artifact": 0.4096118033618034,
+          "human": 0.3343410476421055,
+          "plant_food": 0.125
+        }
+      },
+      "complexity": {
+        "macro_ap": 0.31086231879856496,
+        "balanced_accuracy": 0.3132440476190476,
+        "macro_f1": 0.25230943441206266,
+        "confusion": [
+          [
+            1,
+            2,
+            13,
+            0
+          ],
+          [
+            0,
+            4,
+            8,
+            0
+          ],
+          [
+            0,
+            2,
+            12,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ]
+        ],
+        "class_ap": {
+          "animal": 0.5144675478913379,
+          "artifact": 0.3883777968386291,
+          "human": 0.3072705971309595,
+          "plant_food": 0.03333333333333333
+        }
+      },
+      "geometry_macro_ap_ci": [
+        0.2964751387569505,
+        0.5010412995938398
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.053263638628120745,
+        0.18733111739292155
+      ],
+      "shuffle_p": 0.26,
+      "shuffled_macro_ap_mean": 0.3184791796504009,
+      "shuffled_macro_ap_95": 0.4954061110149698,
+      "bootstrap_draws": 653
+    },
+    {
+      "task": "animate",
+      "sources": [
+        "LinearB",
+        "Maya"
+      ],
+      "target": "Egyptian",
+      "classes": [
+        "animate",
+        "inanimate"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "animate": 14,
+          "inanimate": 17
+        },
+        "Maya": {
+          "animate": 30,
+          "inanimate": 13
+        }
+      },
+      "target_counts": {
+        "animate": 9,
+        "inanimate": 12
+      },
+      "target_groups": 21,
+      "prior_macro_ap": 0.5,
+      "geometry": {
+        "macro_ap": 0.7557768756298169,
+        "balanced_accuracy": 0.5694444444444444,
+        "macro_f1": 0.5333333333333333,
+        "confusion": [
+          [
+            2,
+            7
+          ],
+          [
+            1,
+            11
+          ]
+        ],
+        "class_ap": {
+          "animate": 0.6393578643578643,
+          "inanimate": 0.8721958869017693
+        },
+        "auroc": 0.7685185185185186
+      },
+      "complexity": {
+        "macro_ap": 0.6277105710671242,
+        "balanced_accuracy": 0.5694444444444444,
+        "macro_f1": 0.4951923076923077,
+        "confusion": [
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            3
+          ]
+        ],
+        "class_ap": {
+          "animate": 0.5330314260138822,
+          "inanimate": 0.7223897161203663
+        },
+        "auroc": 0.5740740740740742
+      },
+      "geometry_macro_ap_ci": [
+        0.6003486192456781,
+        0.9603112362397218
+      ],
+      "geometry_minus_complexity_ci": [
+        -0.1373543327097403,
+        0.37129712618258714
+      ],
+      "shuffle_p": 0.12,
+      "shuffled_macro_ap_mean": 0.5831014351262976,
+      "shuffled_macro_ap_95": 0.8275288894720978,
+      "bootstrap_draws": 1000
+    },
+    {
+      "task": "category",
+      "sources": [
+        "LinearB",
+        "Maya"
+      ],
+      "target": "Egyptian",
+      "classes": [
+        "animal",
+        "artifact",
+        "human",
+        "plant_food"
+      ],
+      "source_counts": {
+        "LinearB": {
+          "human": 2,
+          "animal": 12,
+          "plant_food": 8,
+          "artifact": 9
+        },
+        "Maya": {
+          "animal": 16,
+          "human": 14,
+          "artifact": 12,
+          "plant_food": 1
+        }
+      },
+      "target_counts": {
+        "human": 7,
+        "plant_food": 6,
+        "animal": 2,
+        "artifact": 6
+      },
+      "target_groups": 21,
+      "prior_macro_ap": 0.25,
+      "geometry": {
+        "macro_ap": 0.5154828845618319,
+        "balanced_accuracy": 0.35714285714285715,
+        "macro_f1": 0.26679841897233203,
+        "confusion": [
+          [
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            3,
+            0
+          ],
+          [
+            0,
+            5,
+            1,
+            0
+          ]
+        ],
+        "class_ap": {
+          "animal": 0.35,
+          "artifact": 0.6678571428571428,
+          "human": 0.6754578754578755,
+          "plant_food": 0.36861651993230937
+        }
+      },
+      "complexity": {
+        "macro_ap": 0.3444907249183565,
+        "balanced_accuracy": 0.42857142857142855,
+        "macro_f1": 0.3817460317460317,
+        "confusion": [
+          [
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            4,
+            0
+          ],
+          [
+            2,
+            0,
+            5,
+            0
+          ],
+          [
+            2,
+            1,
+            2,
+            1
+          ]
+        ],
+        "class_ap": {
+          "animal": 0.18333333333333335,
+          "artifact": 0.4646512113617376,
+          "human": 0.4027777777777778,
+          "plant_food": 0.3272005772005772
+        }
+      },
+      "geometry_macro_ap_ci": [
+        0.38202106548565523,
+        0.751832680283345
+      ],
+      "geometry_minus_complexity_ci": [
+        0.01463867357840569,
+        0.3545678829860676
+      ],
+      "shuffle_p": 0.015,
+      "shuffled_macro_ap_mean": 0.35393427122885524,
+      "shuffled_macro_ap_95": 0.48471029514124375,
+      "bootstrap_draws": 871
+    }
+  ]
+}
