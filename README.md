@@ -7,7 +7,9 @@ Imagine a label on an ancient container. Even if we cannot read the language, we
 
 We investigate whether functional and broad conceptual information can transfer between ancient writing traditions with no established shared linguistic ancestry, using sign structure, context and independent knowledge of the objects on which inscriptions appear. This builds on comparative classifier research, cross-language semantic maps, visual lexical induction and computational decipherment. It is not a claim that ancient scripts share a language or that the Indus script has been deciphered.
 
-**Status: v0.1 research note, exploratory; not peer-reviewed.** Snapshot: 20 December 2026. This repository exposes original aggregate development results and an evaluation design for a stronger test. The new geometry pilot below tests held-out scripts, but this is not a completed, independently blinded occurrence-level benchmark or a trained translation system.
+**Version 0.2 · 20 December 2026 · Exploratory research, not peer-reviewed**
+
+[What can the neighbors of a sign tell us?](experiments/context-transfer/README.md) reports the latest tests. The Egyptian-trained model fell short of simple frequency in Maya and Linear B. Within Akkadian, a model trained on one archive ranked word versus sound uses of the same sign at 58.7% concordance on fresh royal inscriptions. A tie gives 50%. The model had no labeled training examples of the sign being judged. No specific word or Indus reading follows from this result.
 
 - [Plain-language research paper](paper.md)
 - [Literature and annotated bibliography](sources.md) · [BibTeX](references.bib)
