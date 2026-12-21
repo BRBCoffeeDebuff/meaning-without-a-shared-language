@@ -1,0 +1,14 @@
+{
+  "documents": 397,
+  "tokens": 46167,
+  "types": 301,
+  "counts": {
+    "0": 27168,
+    "unlabeled": 9057,
+    "1": 9942
+  },
+  "labeled_tokens": 37110,
+  "mixed_types": 176,
+  "mixed_labeled_tokens": 33170,
+  "output_sha256": "8d85142778fd7d4766efb1c407e216186a57d57c984000fb6f040af431110cab"
+}

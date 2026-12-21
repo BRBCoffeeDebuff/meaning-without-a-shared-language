@@ -1,0 +1,37 @@
+{
+  "held_out_majority_audit_90": {
+    "eligible": 116,
+    "agrees": 115
+  },
+  "held_out_majority_audit_pure": {
+    "eligible": 70,
+    "agrees": 69
+  },
+  "candidate_records": 400,
+  "nonempty_files": 398,
+  "used_documents": {
+    "incidence": 200,
+    "labels": 197
+  },
+  "tokens": 24489,
+  "types": 289,
+  "incidence_pairs": 8772,
+  "annotation_tokens": {
+    "0": 12832,
+    "1": 4707
+  },
+  "n_role_90": {
+    "0": 75,
+    "1": 43
+  },
+  "n_role_pure": {
+    "1": 36,
+    "0": 36
+  },
+  "output_sha256": {
+    "incidence.tsv": "cb32163ebbf7a5e1e22c51a9fe324566f9a93257b978cbf808107ea61e8c2613",
+    "gold.tsv": "858cc74828c9c7ee3c21d95d52b89695fd75f635f5eea494d2394604b3208d11",
+    "gold_pure.tsv": "90420224a2f4bf93bd6f70dcc70eea047704bb79120617d1df6f16647576bcd5",
+    "manifest.tsv": "735c803cbd094f0b999e60db654d4668b09858992bbbe47e9b155ccf8edb363f"
+  }
+}

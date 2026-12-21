@@ -1,0 +1,43 @@
+{
+  "input_rows": 7370,
+  "unique_identifiers": 4794,
+  "units": 4451,
+  "possible_commentary": 34,
+  "no_number": 14,
+  "no_mapped_sign": 268,
+  "conflict_or_repeated_site_number": 27,
+  "sign_types": 200,
+  "edges": 30584,
+  "tokens": 45967,
+  "sites": {
+    "KH": 4,
+    "KN": 3111,
+    "MY": 58,
+    "PY": 1023,
+    "TH": 247,
+    "TI": 8
+  },
+  "sha256_source": "0a1e6acaabf73b8232fab89e95fc64024202027f4681f20cf71d2084cd2da0ea",
+  "support": {
+    "1": {
+      "0": 67,
+      "1": 113
+    },
+    "2": {
+      "0": 66,
+      "1": 70
+    },
+    "3": {
+      "0": 66,
+      "1": 60
+    },
+    "5": {
+      "0": 66,
+      "1": 43
+    },
+    "10": {
+      "0": 64,
+      "1": 35
+    }
+  }
+}

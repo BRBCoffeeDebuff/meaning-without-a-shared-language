@@ -1,0 +1,25 @@
+{
+  "first_index": 400,
+  "last_index": 799,
+  "candidate_records": 400,
+  "previous_distinct_streams": 397,
+  "exclusions": {
+    "empty_blob": 3
+  },
+  "documents": 397,
+  "tokens": 55931,
+  "types": 305,
+  "counts": {
+    "1": 11884,
+    "0": 33555,
+    "unlabeled": 10492
+  },
+  "labeled_tokens": 45439,
+  "mixed_types": 170,
+  "mixed_labeled_tokens": 41151,
+  "output_sha256": {
+    "occakk.tsv": "92bb962545166d12ed52c6f6d85dc6eedca86c238573b15f741070454b3c84fd",
+    "manifest.tsv": "568a2ab32f2d9b7a37e20ee5f8bcce3252c588994726ff4d313242e2d31bd094",
+    "excluded.tsv": "4a382ebc45dfce623a2a3339dc21b2bc2b16cd53b571139346e9f1bfc9422557"
+  }
+}
