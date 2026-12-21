@@ -1,0 +1,35 @@
+# Meaning Without a Shared Language
+## Cross-writing-tradition semantic inference
+
+**Can we learn what an unknown written sign is doing, without knowing how it was spoken?**
+
+Imagine a label on an ancient container. Even if we cannot read the language, we might infer that one part of the label describes a quantity and another identifies a place. We cannot thereby tell whether the place is a port, a farm or a city, nor can we pronounce its name. That difference is the central research question.
+
+We investigate whether functional and broad conceptual information can transfer between ancient writing traditions with no established shared linguistic ancestry, using sign structure, context and independent knowledge of the objects on which inscriptions appear. This builds on comparative classifier research, cross-language semantic maps, visual lexical induction and computational decipherment. It is not a claim that ancient scripts share a language or that the Indus script has been deciphered.
+
+**Status: v0.1 research note, exploratory; not peer-reviewed.** Snapshot: 20 December 2026. This repository exposes original aggregate development results and an evaluation design for a stronger test. It does not contain a completed blind independent-script benchmark or a trained translation system.
+
+- [Plain-language research paper](paper.md)
+- [Literature and annotated bibliography](sources.md) · [BibTeX](references.bib)
+- [Prospective benchmark protocol](benchmark.md)
+- [Data, provenance, and reproducibility limitations](data/README.md)
+- [All 184 linked test-result summaries from studies 160–193](data/result-index.csv)
+- [Measurement transfer: 36 aggregate rows](data/study193-transfer.csv)
+- [Reproduce the published summary calculations](scripts/summarize.py)
+
+### What we currently learned
+
+| Development observation | Meaning |
+| --- | --- |
+| In Study 160 a hill/landscape cue improved geographic-name ranking in several readable corpora, including Egyptian when trained on Sumerian. | Broad conceptual categories could help prioritize candidates; the hand-defined family and annotation pipeline may carry semantic information. |
+| Study 193's unshared-method Greek subset: 11/13 measurement dimensions correct versus 7/13 majority; product family 4/13, tied with majority. | Broad categories were easier than fine categories in this screen; small, selected and retrospective. |
+| Study 161 failed every cross-script role-ranking gate; Study 173's unit-choice score was chance-level. | Transfer is selective, not universal. |
+| Study 178 recovered 50/57 overt epithets but 0/57 names. | Relational functions may be more recoverable than arbitrary lexical labels; this bilingual task is not independent cross-script validation. |
+
+The development evidence motivates, but does not establish, the proposed capability. See the paper for alternative explanations and the full index for negative results.
+
+### Contributing
+
+We welcome critical replication, philological review, corrections to the bibliography, and clearly licensed benchmark data. Keep glyph depictions, observed features, expert labels, and archaeological interpretations separate. Do not upload restricted corpus text or images; record exact dataset release and terms. Do not present speculative readings as established meanings.
+
+This project follows the earlier [Indus research workflow](https://github.com/BRBCoffeeDebuff/indusLongRunningWorkflow). Please cite specific versions of both projects and primary corpus authors. No blanket open license is asserted over third-party data; rights and licensing decisions for future releases must be documented first.
