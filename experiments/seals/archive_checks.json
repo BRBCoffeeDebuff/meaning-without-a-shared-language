@@ -1,0 +1,1277 @@
+{
+  "first": {
+    "Puzriš-Dagan": {
+      "records": 575,
+      "items": {
+        "udu": 263,
+        "gu4": 114,
+        "sila4": 96,
+        "masz2": 37,
+        "sze": 41,
+        "ab2": 13,
+        "kasz": 3,
+        "tug2": 3,
+        "ziz2": 2,
+        "zu2-lum": 3
+      },
+      "formula": {
+        "i3-dab5": 153,
+        "i3-dab5/mu-kux(DU)": 5,
+        "ba-zi/kiszib3": 16,
+        "ba-zi/giri3": 108,
+        "ba-zi": 61,
+        "giri3/i3-dab5": 40,
+        "szu ba-ti": 30,
+        "giri3/i3-dab5/mu-kux(DU)": 29,
+        "kiszib3": 22,
+        "giri3/szu ba-ti": 7,
+        "kiszib3/szu ba-ti": 7,
+        "giri3/i3-dab5/kiszib3/zi-ga": 1,
+        "i3-dab5/kiszib3": 11,
+        "ba-zi/giri3/zi-ga": 6,
+        "ba-an-ti/giri3": 4,
+        "i3-dab5/kiszib3/mu-kux(DU)": 2,
+        "ba-zi/giri3/szu ba-ti": 4,
+        "i3-dab5/ugula": 2,
+        "kiszib3/zi-ga": 1,
+        "giri3": 15,
+        "ugula": 2,
+        "i3-dab5/zi-ga": 1,
+        "giri3/kiszib3": 5,
+        "ba-zi/giri3/mu-kux(DU)": 1,
+        "ba-zi/giri3/szu ba-ti/zi-ga": 1,
+        "ba-zi/i3-dab5": 9,
+        "giri3/i3-dab5/ugula": 2,
+        "mu-kux(DU)": 3,
+        "i3-dab5/mu-kux(DU)/ugula": 1,
+        "ba-zi/giri3/szu ba-ti/ugula": 3,
+        "giri3/i3-dab5/mu-kux(DU)/ugula": 1,
+        "ba-zi/kiszib3/szu ba-ti": 1,
+        "szu ba-ti/ugula": 1,
+        "i3-dab5/mu-kux(DU)/zi-ga": 1,
+        "giri3/mu-kux(DU)/szu ba-ti": 1,
+        "mu-kux(DU)/szu ba-ti": 1,
+        "ba-zi/giri3/ugula": 2,
+        "ba-an-ti": 5,
+        "ba-an-ti/ba-zi/giri3/zi-ga": 1,
+        "giri3/ugula": 1,
+        "zi-ga": 1,
+        "kiszib3/szu ba-ti/zi-ga": 1,
+        "ba-zi/kiszib3/zi-ga": 1,
+        "ba-zi/mu-kux(DU)": 1,
+        "giri3/zi-ga": 1,
+        "ba-zi/giri3/kiszib3": 1,
+        "ba-zi/giri3/kiszib3/zi-ga": 1,
+        "ba-an-ti/kiszib3": 1
+      },
+      "largest": [
+        "S000466",
+        133
+      ],
+      "all": {
+        "records": 575,
+        "groups": 29,
+        "pairs": 6859,
+        "active": 19,
+        "observed": 0.3765054174103676,
+        "expected": 0.2980258554912176,
+        "excess": 0.07847956191914994,
+        "ci": [
+          0.025152625138214035,
+          0.13997933334025128
+        ],
+        "null_mean": 0.2979983520208914,
+        "null_interval": [
+          0.2377003668944083,
+          0.35097196072122333
+        ],
+        "p_upper": 0.0004,
+        "above": 11,
+        "below": 2,
+        "paired_documents": 300,
+        "movable": 228,
+        "paired_movable": 156,
+        "pair_weighted": 0.2573261408368567,
+        "partner_counts": {
+          "Puzriš-Dagan": 29
+        }
+      },
+      "without_largest": {
+        "records": 442,
+        "groups": 28,
+        "pairs": 890,
+        "active": 17,
+        "observed": 0.3810728302129576,
+        "expected": 0.3140863256720476,
+        "excess": 0.06698650454091006,
+        "ci": [
+          0.017376625993531517,
+          0.12535652497960081
+        ],
+        "null_mean": 0.3142874467256572,
+        "null_interval": [
+          0.25292388167388163,
+          0.36771741872776914
+        ],
+        "p_upper": 0.0052,
+        "above": 10,
+        "below": 1,
+        "paired_documents": 167,
+        "movable": 127,
+        "paired_movable": 61,
+        "pair_weighted": 0.31573033707865167,
+        "partner_counts": {
+          "Puzriš-Dagan": 28
+        }
+      },
+      "animals_only": {
+        "records": 523,
+        "groups": 25,
+        "pairs": 6810,
+        "active": 17,
+        "observed": 0.43767791705422693,
+        "expected": 0.343860305905575,
+        "excess": 0.0938176111486519,
+        "ci": [
+          0.033416545208218996,
+          0.16074274254434245
+        ],
+        "null_mean": 0.34376214485189144,
+        "null_interval": [
+          0.27491653936548854,
+          0.404816332872054
+        ],
+        "p_upper": 0.0006,
+        "above": 11,
+        "below": 1,
+        "paired_documents": 287,
+        "movable": 224,
+        "paired_movable": 154,
+        "pair_weighted": 0.2591776798825257,
+        "partner_counts": {
+          "Puzriš-Dagan": 25
+        }
+      },
+      "animals_single_head": {
+        "records": 397,
+        "groups": 15,
+        "pairs": 3770,
+        "active": 8,
+        "observed": 0.40364212235936675,
+        "expected": 0.3392219751770045,
+        "excess": 0.0644201471823623,
+        "ci": [
+          -0.010482328852326984,
+          0.14335028677765704
+        ],
+        "null_mean": 0.3393139166093859,
+        "null_interval": [
+          0.301380569483717,
+          0.38989324654757807
+        ],
+        "p_upper": 0.0022,
+        "above": 6,
+        "below": 1,
+        "paired_documents": 177,
+        "movable": 152,
+        "paired_movable": 92,
+        "pair_weighted": 0.24854111405835544,
+        "partner_counts": {
+          "Puzriš-Dagan": 15
+        }
+      },
+      "animals_verbs": {
+        "records": 492,
+        "groups": 24,
+        "pairs": 6155,
+        "active": 15,
+        "observed": 0.6123501829605865,
+        "expected": 0.5459511480008598,
+        "excess": 0.06639903495972665,
+        "ci": [
+          -0.019073604565099798,
+          0.14497863884094359
+        ],
+        "null_mean": 0.5461828814804847,
+        "null_interval": [
+          0.47015349999552375,
+          0.6162754048170909
+        ],
+        "p_upper": 0.0358,
+        "above": 10,
+        "below": 2,
+        "paired_documents": 272,
+        "movable": 173,
+        "paired_movable": 126,
+        "pair_weighted": 0.5579203899268887,
+        "partner_counts": {
+          "Puzriš-Dagan": 24
+        }
+      },
+      "animals_across_years": {
+        "records": 523,
+        "groups": 17,
+        "pairs": 4694,
+        "active": 11,
+        "observed": 0.3122922666033434,
+        "expected": 0.23852314206296815,
+        "excess": 0.07376912454037529,
+        "ci": [
+          0.004655081440189352,
+          0.1506148158958481
+        ],
+        "null_mean": 0.23817621388089813,
+        "null_interval": [
+          0.14200272658045143,
+          0.3276282790776811
+        ],
+        "p_upper": 0.088,
+        "above": 8,
+        "below": 1,
+        "paired_documents": 254,
+        "movable": 224,
+        "paired_movable": 139,
+        "pair_weighted": 0.24094588836812952,
+        "partner_counts": {
+          "Puzriš-Dagan": 17
+        }
+      },
+      "same_legend": {
+        "records": 285,
+        "groups": 7,
+        "pairs": 3740,
+        "active": 5,
+        "observed": 0.15010950142673524,
+        "expected": 0.098806611840758,
+        "excess": 0.051302889585977236,
+        "ci": [
+          0.016249979533067196,
+          0.08987441130298272
+        ],
+        "null_mean": 0.09861307633436155,
+        "null_interval": [
+          0.0751182467977199,
+          0.1308340838939083
+        ],
+        "p_upper": 0.0002,
+        "above": 4,
+        "below": 0,
+        "paired_documents": 144,
+        "movable": 102,
+        "paired_movable": 81,
+        "pair_weighted": 0.2732620320855615,
+        "partner_counts": {
+          "Puzriš-Dagan": 7
+        }
+      },
+      "specific_id": {
+        "records": 575,
+        "groups": 29,
+        "pairs": 6859,
+        "active": 19,
+        "observed": 0.3765054174103676,
+        "expected": 0.2980258554912176,
+        "excess": 0.07847956191914994,
+        "ci": [
+          0.025152625138214035,
+          0.13997933334025128
+        ],
+        "null_mean": 0.2979983520208914,
+        "null_interval": [
+          0.2377003668944083,
+          0.35097196072122333
+        ],
+        "p_upper": 0.0004,
+        "above": 11,
+        "below": 2,
+        "paired_documents": 300,
+        "movable": 228,
+        "paired_movable": 156,
+        "pair_weighted": 0.2573261408368567,
+        "partner_counts": {
+          "Puzriš-Dagan": 29
+        }
+      },
+      "same_format": {
+        "records": 575,
+        "groups": 29,
+        "pairs": 6859,
+        "active": 19,
+        "observed": 0.3765054174103676,
+        "expected": 0.2980885800056355,
+        "excess": 0.07841683740473204,
+        "ci": [
+          0.024875445354147745,
+          0.14053008296513655
+        ],
+        "null_mean": 0.29817105848743664,
+        "null_interval": [
+          0.23909479648298257,
+          0.35077474613330983
+        ],
+        "p_upper": 0.0004,
+        "above": 11,
+        "below": 2,
+        "paired_documents": 300,
+        "movable": 225,
+        "paired_movable": 156,
+        "pair_weighted": 0.2573261408368567,
+        "partner_counts": {
+          "Puzriš-Dagan": 29
+        }
+      },
+      "later_year": {
+        "groups": 19,
+        "documents": 231,
+        "with_local_baseline": 561,
+        "seal": 0.31984466111054133,
+        "local_item": 0.11895671038139277,
+        "ci_gain": [
+          0.008071172248803804,
+          0.3782254353635932
+        ],
+        "by_document": [
+          0.41378066378066375,
+          0.13852813852813853
+        ]
+      }
+    },
+    "Umma": {
+      "records": 1019,
+      "items": {
+        "udu": 109,
+        "sze": 462,
+        "gu4": 36,
+        "sila4": 28,
+        "ku6": 26,
+        "kasz": 210,
+        "zu2-lum": 33,
+        "tug2": 48,
+        "masz2": 31,
+        "ab2": 9,
+        "ziz2": 26,
+        "szah2": 1
+      },
+      "formula": {
+        "giri3/kiszib3": 61,
+        "kiszib3": 635,
+        "szu ba-ti": 167,
+        "ba-zi": 1,
+        "giri3/kiszib3/szu ba-ti": 1,
+        "ba-an-ti": 17,
+        "i3-dab5": 11,
+        "kiszib3/ugula": 14,
+        "kiszib3/zi-ga": 22,
+        "zi-ga": 4,
+        "kiszib3/mu-kux(DU)": 8,
+        "giri3": 14,
+        "kiszib3/szu ba-ti": 33,
+        "szu ba-ti/ugula": 3,
+        "giri3/i3-dab5": 1,
+        "giri3/szu ba-ti": 4,
+        "giri3/kiszib3/zi-ga": 6,
+        "giri3/kiszib3/mu-kux(DU)": 1,
+        "ba-zi/kiszib3": 2,
+        "i3-dab5/kiszib3": 1,
+        "i3-dab5/mu-kux(DU)": 1,
+        "ugula": 4,
+        "giri3/kiszib3/ugula": 2,
+        "ba-zi/giri3/kiszib3": 1,
+        "giri3/zi-ga": 1,
+        "kiszib3/szu ba-ti/ugula": 1,
+        "kiszib3/mu-kux(DU)/zi-ga": 2,
+        "ba-zi/giri3": 1
+      },
+      "largest": [
+        "S000033",
+        270
+      ],
+      "all": {
+        "records": 1019,
+        "groups": 44,
+        "pairs": 28942,
+        "active": 17,
+        "observed": 0.5536903265061295,
+        "expected": 0.5830008106861568,
+        "excess": -0.029310484180027362,
+        "ci": [
+          -0.08109669631379081,
+          0.01431022410491867
+        ],
+        "null_mean": 0.5833518295636994,
+        "null_interval": [
+          0.5412340366322924,
+          0.6226974963384736
+        ],
+        "p_upper": 0.9118,
+        "above": 6,
+        "below": 8,
+        "paired_documents": 533,
+        "movable": 269,
+        "paired_movable": 120,
+        "pair_weighted": 0.5930827171584548,
+        "partner_counts": {
+          "Umma": 44
+        }
+      },
+      "without_largest": {
+        "records": 749,
+        "groups": 43,
+        "pairs": 3958,
+        "active": 16,
+        "observed": 0.5520328928345604,
+        "expected": 0.5827733449731413,
+        "excess": -0.030740452138580905,
+        "ci": [
+          -0.08272775446975755,
+          0.014509148510418119
+        ],
+        "null_mean": 0.5827881038319846,
+        "null_interval": [
+          0.5390983965987978,
+          0.6235872575361585
+        ],
+        "p_upper": 0.9188,
+        "above": 6,
+        "below": 7,
+        "paired_documents": 263,
+        "movable": 190,
+        "paired_movable": 49,
+        "pair_weighted": 0.3918645780697322,
+        "partner_counts": {
+          "Umma": 43
+        }
+      },
+      "animals_only": {
+        "records": 214,
+        "groups": 14,
+        "pairs": 3251,
+        "active": 3,
+        "observed": 0.5373246304415054,
+        "expected": 0.5297749363559053,
+        "excess": 0.007549694085600078,
+        "ci": [
+          -0.000756943998973628,
+          0.023234288534066495
+        ],
+        "null_mean": 0.5297849006563242,
+        "null_interval": [
+          0.5063866942180899,
+          0.5390023445995888
+        ],
+        "p_upper": 0.3448,
+        "above": 2,
+        "below": 1,
+        "paired_documents": 181,
+        "movable": 57,
+        "paired_movable": 52,
+        "pair_weighted": 0.4583205167640726,
+        "partner_counts": {
+          "Umma": 14
+        }
+      },
+      "animals_single_head": {
+        "records": 159,
+        "groups": 12,
+        "pairs": 1662,
+        "active": 2,
+        "observed": 0.6088751517923187,
+        "expected": 0.6101626082925206,
+        "excess": -0.001287456500201974,
+        "ci": [
+          -0.0034389132398855073,
+          0.0
+        ],
+        "null_mean": 0.6101523545208051,
+        "null_interval": [
+          0.6085463508281692,
+          0.6122481746108556
+        ],
+        "p_upper": 0.8332,
+        "above": 0,
+        "below": 2,
+        "paired_documents": 132,
+        "movable": 23,
+        "paired_movable": 21,
+        "pair_weighted": 0.5367027677496992,
+        "partner_counts": {
+          "Umma": 12
+        }
+      },
+      "animals_verbs": {
+        "records": 36,
+        "groups": 3,
+        "pairs": 44,
+        "active": 1,
+        "observed": 0.25339366515837103,
+        "expected": 0.25339366515837103,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.2533936651583711,
+        "null_interval": [
+          0.25339366515837103,
+          0.25339366515837103
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0,
+        "paired_documents": 21,
+        "movable": 2,
+        "paired_movable": 2,
+        "pair_weighted": 0.3409090909090909,
+        "partner_counts": {
+          "Umma": 3
+        }
+      },
+      "animals_across_years": {
+        "records": 214,
+        "groups": 8,
+        "pairs": 2522,
+        "active": 3,
+        "observed": 0.4558029689608637,
+        "expected": 0.448748355874357,
+        "excess": 0.007054613086506671,
+        "ci": [
+          -0.0032464452658960904,
+          0.0234375
+        ],
+        "null_mean": 0.4487798860892873,
+        "null_interval": [
+          0.4243989467816699,
+          0.459272135187467
+        ],
+        "p_upper": 0.4412,
+        "above": 2,
+        "below": 1,
+        "paired_documents": 162,
+        "movable": 57,
+        "paired_movable": 52,
+        "pair_weighted": 0.45241871530531325,
+        "partner_counts": {
+          "Umma": 8
+        }
+      },
+      "same_legend": {
+        "records": 664,
+        "groups": 18,
+        "pairs": 16495,
+        "active": 9,
+        "observed": 0.5444159725102966,
+        "expected": 0.5155502200479135,
+        "excess": 0.028865752462383085,
+        "ci": [
+          -0.023199304276652344,
+          0.09831019690682753
+        ],
+        "null_mean": 0.5160128499554565,
+        "null_interval": [
+          0.4651690384597402,
+          0.5678010261825837
+        ],
+        "p_upper": 0.2632,
+        "above": 2,
+        "below": 3,
+        "paired_documents": 335,
+        "movable": 139,
+        "paired_movable": 69,
+        "pair_weighted": 0.6124886329190664,
+        "partner_counts": {
+          "Umma": 18
+        }
+      },
+      "specific_id": {
+        "records": 1019,
+        "groups": 37,
+        "pairs": 27486,
+        "active": 12,
+        "observed": 0.6241505748598974,
+        "expected": 0.6570956517715401,
+        "excess": -0.03294507691164268,
+        "ci": [
+          -0.09161838631906204,
+          0.015529048635569078
+        ],
+        "null_mean": 0.6572246653189694,
+        "null_interval": [
+          0.6099391032531883,
+          0.6982959708314771
+        ],
+        "p_upper": 0.922,
+        "above": 4,
+        "below": 7,
+        "paired_documents": 501,
+        "movable": 269,
+        "paired_movable": 113,
+        "pair_weighted": 0.6049625263770647,
+        "partner_counts": {
+          "Umma": 37
+        }
+      },
+      "same_format": {
+        "records": 1019,
+        "groups": 44,
+        "pairs": 28942,
+        "active": 17,
+        "observed": 0.5536903265061295,
+        "expected": 0.5830419539009312,
+        "excess": -0.029351627394801703,
+        "ci": [
+          -0.08168984819384069,
+          0.014896892486055096
+        ],
+        "null_mean": 0.583145319806666,
+        "null_interval": [
+          0.540546051325968,
+          0.6239645456492394
+        ],
+        "p_upper": 0.9124,
+        "above": 6,
+        "below": 8,
+        "paired_documents": 533,
+        "movable": 262,
+        "paired_movable": 120,
+        "pair_weighted": 0.5930827171584548,
+        "partner_counts": {
+          "Umma": 44
+        }
+      },
+      "later_year": {
+        "groups": 33,
+        "documents": 443,
+        "with_local_baseline": 1003,
+        "seal": 0.5476421438090366,
+        "local_item": 0.6263079874002533,
+        "ci_gain": [
+          -0.2282312799570262,
+          0.07429895974672089
+        ],
+        "by_document": [
+          0.6224604966139955,
+          0.733446200150489
+        ]
+      }
+    }
+  },
+  "second": {
+    "Puzriš-Dagan": {
+      "records": 260,
+      "items": {
+        "gu4": 53,
+        "udu": 133,
+        "sila4": 51,
+        "masz2": 14,
+        "ab2": 7,
+        "sze": 2
+      },
+      "formula": {
+        "ba-zi": 94,
+        "i3-dab5/kiszib3/mu-kux(DU)": 3,
+        "giri3/i3-dab5": 14,
+        "i3-dab5": 45,
+        "i3-dab5/kiszib3": 17,
+        "ba-zi/kiszib3": 7,
+        "kiszib3/szu ba-ti": 5,
+        "giri3/i3-dab5/mu-kux(DU)": 20,
+        "ba-zi/giri3": 32,
+        "szu ba-ti": 3,
+        "mu-kux(DU)": 1,
+        "kiszib3": 6,
+        "ba-zi/i3-dab5": 2,
+        "giri3/mu-kux(DU)": 1,
+        "giri3/i3-dab5/ugula": 1,
+        "giri3": 2,
+        "ba-an-ti/kiszib3": 1,
+        "ba-an-ti": 1,
+        "giri3/kiszib3": 1,
+        "giri3/i3-dab5/kiszib3": 1,
+        "giri3/i3-dab5/mu-kux(DU)/ugula": 1,
+        "i3-dab5/zi-ga": 1,
+        "kiszib3/zi-ga": 1
+      },
+      "largest": [
+        "S000518",
+        84
+      ],
+      "all": {
+        "records": 260,
+        "groups": 14,
+        "pairs": 3030,
+        "active": 12,
+        "observed": 0.4713277520408535,
+        "expected": 0.38093945298357007,
+        "excess": 0.09038829905728334,
+        "ci": [
+          0.04295305348411886,
+          0.13870513735064516
+        ],
+        "null_mean": 0.3807974788617396,
+        "null_interval": [
+          0.33066755526487623,
+          0.42530549435326964
+        ],
+        "p_upper": 0.0002,
+        "above": 8,
+        "below": 2,
+        "paired_documents": 247,
+        "movable": 78,
+        "paired_movable": 77,
+        "pair_weighted": 0.6138613861386139,
+        "partner_counts": {
+          "Puzriš-Dagan": 14
+        }
+      },
+      "without_largest": {
+        "records": 176,
+        "groups": 13,
+        "pairs": 1191,
+        "active": 10,
+        "observed": 0.44676472598167116,
+        "expected": 0.35745398938442796,
+        "excess": 0.08931073659724321,
+        "ci": [
+          0.038136101376586205,
+          0.14529372440333294
+        ],
+        "null_mean": 0.35855821781112146,
+        "null_interval": [
+          0.3069325668158192,
+          0.4109752560462215
+        ],
+        "p_upper": 0.0002,
+        "above": 7,
+        "below": 2,
+        "paired_documents": 163,
+        "movable": 54,
+        "paired_movable": 53,
+        "pair_weighted": 0.3408900083963056,
+        "partner_counts": {
+          "Puzriš-Dagan": 13
+        }
+      },
+      "animals_only": {
+        "records": 258,
+        "groups": 13,
+        "pairs": 3024,
+        "active": 11,
+        "observed": 0.4947632201465601,
+        "expected": 0.40596898355495586,
+        "excess": 0.08879423659160429,
+        "ci": [
+          0.039031279814961115,
+          0.14142447726881732
+        ],
+        "null_mean": 0.4058425893735318,
+        "null_interval": [
+          0.353563480876314,
+          0.4520628627857473
+        ],
+        "p_upper": 0.0002,
+        "above": 7,
+        "below": 2,
+        "paired_documents": 242,
+        "movable": 78,
+        "paired_movable": 76,
+        "pair_weighted": 0.6147486772486772,
+        "partner_counts": {
+          "Puzriš-Dagan": 13
+        }
+      },
+      "animals_single_head": {
+        "records": 171,
+        "groups": 7,
+        "pairs": 1454,
+        "active": 5,
+        "observed": 0.5848487154458851,
+        "expected": 0.5452884319549243,
+        "excess": 0.03956028349096076,
+        "ci": [
+          -0.0008811351235113134,
+          0.10306193989479934
+        ],
+        "null_mean": 0.5452399064758625,
+        "null_interval": [
+          0.4974385545688129,
+          0.5955723590966524
+        ],
+        "p_upper": 0.077,
+        "above": 4,
+        "below": 1,
+        "paired_documents": 144,
+        "movable": 25,
+        "paired_movable": 24,
+        "pair_weighted": 0.6189821182943603,
+        "partner_counts": {
+          "Puzriš-Dagan": 7
+        }
+      },
+      "animals_verbs": {
+        "records": 250,
+        "groups": 13,
+        "pairs": 2898,
+        "active": 11,
+        "observed": 0.6492570410193441,
+        "expected": 0.5816095263947665,
+        "excess": 0.06764751462457758,
+        "ci": [
+          0.021651561849030724,
+          0.11859326559340196
+        ],
+        "null_mean": 0.5820561302123355,
+        "null_interval": [
+          0.5282817312440198,
+          0.6309914675567023
+        ],
+        "p_upper": 0.0014,
+        "above": 8,
+        "below": 2,
+        "paired_documents": 235,
+        "movable": 62,
+        "paired_movable": 60,
+        "pair_weighted": 0.8864734299516909,
+        "partner_counts": {
+          "Puzriš-Dagan": 13
+        }
+      },
+      "animals_across_years": {
+        "records": 258,
+        "groups": 12,
+        "pairs": 2271,
+        "active": 11,
+        "observed": 0.45153394981201184,
+        "expected": 0.36225478123789484,
+        "excess": 0.089279168574117,
+        "ci": [
+          0.03585708273208274,
+          0.14330012128619288
+        ],
+        "null_mean": 0.36211590724141657,
+        "null_interval": [
+          0.3060066880272882,
+          0.41139352788248096
+        ],
+        "p_upper": 0.0002,
+        "above": 7,
+        "below": 2,
+        "paired_documents": 239,
+        "movable": 78,
+        "paired_movable": 76,
+        "pair_weighted": 0.631439894319683,
+        "partner_counts": {
+          "Puzriš-Dagan": 12
+        }
+      },
+      "same_legend": {
+        "records": 113,
+        "groups": 7,
+        "pairs": 612,
+        "active": 3,
+        "observed": 0.5746718405672128,
+        "expected": 0.5500351314234614,
+        "excess": 0.02463670914375141,
+        "ci": [
+          -0.007042253521126767,
+          0.080952380952381
+        ],
+        "null_mean": 0.5497450544051514,
+        "null_interval": [
+          0.5353861262814985,
+          0.5817140940883395
+        ],
+        "p_upper": 0.1032,
+        "above": 1,
+        "below": 1,
+        "paired_documents": 84,
+        "movable": 11,
+        "paired_movable": 8,
+        "pair_weighted": 0.6683006535947712,
+        "partner_counts": {
+          "Puzriš-Dagan": 7
+        }
+      },
+      "specific_id": {
+        "records": 260,
+        "groups": 14,
+        "pairs": 3030,
+        "active": 12,
+        "observed": 0.4713277520408535,
+        "expected": 0.38093945298357007,
+        "excess": 0.09038829905728334,
+        "ci": [
+          0.04295305348411886,
+          0.13870513735064516
+        ],
+        "null_mean": 0.3807974788617396,
+        "null_interval": [
+          0.33066755526487623,
+          0.42530549435326964
+        ],
+        "p_upper": 0.0002,
+        "above": 8,
+        "below": 2,
+        "paired_documents": 247,
+        "movable": 78,
+        "paired_movable": 77,
+        "pair_weighted": 0.6138613861386139,
+        "partner_counts": {
+          "Puzriš-Dagan": 14
+        }
+      },
+      "same_format": {
+        "records": 260,
+        "groups": 14,
+        "pairs": 3030,
+        "active": 12,
+        "observed": 0.4713277520408535,
+        "expected": 0.38093945298357007,
+        "excess": 0.09038829905728334,
+        "ci": [
+          0.04295305348411886,
+          0.13870513735064516
+        ],
+        "null_mean": 0.3807974788617396,
+        "null_interval": [
+          0.33066755526487623,
+          0.42530549435326964
+        ],
+        "p_upper": 0.0002,
+        "above": 8,
+        "below": 2,
+        "paired_documents": 247,
+        "movable": 78,
+        "paired_movable": 77,
+        "pair_weighted": 0.6138613861386139,
+        "partner_counts": {
+          "Puzriš-Dagan": 14
+        }
+      },
+      "later_year": {
+        "groups": 13,
+        "documents": 203,
+        "with_local_baseline": 251,
+        "seal": 0.46818124540857575,
+        "local_item": 0.1419664672676721,
+        "ci_gain": [
+          0.150342365967366,
+          0.5218539136302295
+        ],
+        "by_document": [
+          0.5673234811165845,
+          0.22167487684729065
+        ]
+      }
+    },
+    "Umma": {
+      "records": 317,
+      "items": {
+        "sze": 167,
+        "udu": 52,
+        "gu4": 3,
+        "sila4": 15,
+        "kasz": 29,
+        "masz2": 15,
+        "zu2-lum": 10,
+        "ku6": 3,
+        "ab2": 1,
+        "tug2": 15,
+        "szah2": 2,
+        "ziz2": 4,
+        "i3": 1
+      },
+      "formula": {
+        "kiszib3": 152,
+        "szu ba-ti": 87,
+        "i3-dab5": 5,
+        "kiszib3/szu ba-ti": 8,
+        "giri3/kiszib3": 26,
+        "giri3": 5,
+        "kiszib3/mu-kux(DU)": 4,
+        "giri3/kiszib3/zi-ga": 1,
+        "kiszib3/zi-ga": 11,
+        "i3-dab5/kiszib3": 3,
+        "giri3/szu ba-ti": 1,
+        "giri3/kiszib3/mu-kux(DU)": 1,
+        "ugula": 3,
+        "kiszib3/ugula": 3,
+        "mu-kux(DU)": 1,
+        "i3-dab5/ugula": 2,
+        "i3-dab5/kiszib3/mu-kux(DU)": 1,
+        "giri3/kiszib3/ugula": 2,
+        "giri3/kiszib3/szu ba-ti": 1
+      },
+      "largest": [
+        "S002932",
+        20
+      ],
+      "all": {
+        "records": 317,
+        "groups": 32,
+        "pairs": 484,
+        "active": 10,
+        "observed": 0.33956563219987046,
+        "expected": 0.34876297343546747,
+        "excess": -0.009197341235597008,
+        "ci": [
+          -0.0342873659155079,
+          0.006956630118569658
+        ],
+        "null_mean": 0.34856076438623396,
+        "null_interval": [
+          0.3322871750742666,
+          0.36313027403259995
+        ],
+        "p_upper": 0.8072,
+        "above": 3,
+        "below": 5,
+        "paired_documents": 189,
+        "movable": 48,
+        "paired_movable": 23,
+        "pair_weighted": 0.48140495867768596,
+        "partner_counts": {
+          "Umma": 32
+        }
+      },
+      "without_largest": {
+        "records": 297,
+        "groups": 31,
+        "pairs": 356,
+        "active": 8,
+        "observed": 0.32304960420631784,
+        "expected": 0.32368106666456853,
+        "excess": -0.0006314624582506762,
+        "ci": [
+          -0.0068290399445729046,
+          0.005806451612903228
+        ],
+        "null_mean": 0.3236265742600374,
+        "null_interval": [
+          0.3135650319763038,
+          0.33086225556735627
+        ],
+        "p_upper": 0.6156,
+        "above": 2,
+        "below": 4,
+        "paired_documents": 169,
+        "movable": 46,
+        "paired_movable": 21,
+        "pair_weighted": 0.34831460674157305,
+        "partner_counts": {
+          "Umma": 31
+        }
+      },
+      "animals_only": {
+        "records": 88,
+        "groups": 12,
+        "pairs": 135,
+        "active": 5,
+        "observed": 0.375,
+        "expected": 0.41133097383097383,
+        "excess": -0.03633097383097383,
+        "ci": [
+          -0.12698412698412698,
+          0.019975332475332477
+        ],
+        "null_mean": 0.4117431916241677,
+        "null_interval": [
+          0.375,
+          0.44964607464607464
+        ],
+        "p_upper": 1.0,
+        "above": 1,
+        "below": 2,
+        "paired_documents": 65,
+        "movable": 10,
+        "paired_movable": 9,
+        "pair_weighted": 0.6962962962962963,
+        "partner_counts": {
+          "Umma": 12
+        }
+      },
+      "animals_single_head": {
+        "records": 72,
+        "groups": 7,
+        "pairs": 119,
+        "active": 3,
+        "observed": 0.5015460729746444,
+        "expected": 0.5038136466707895,
+        "excess": -0.0022675736961451248,
+        "ci": [
+          -0.006802721088435374,
+          0.0
+        ],
+        "null_mean": 0.5037900591868528,
+        "null_interval": [
+          0.5015460729746444,
+          0.5083487940630798
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 1,
+        "paired_documents": 51,
+        "movable": 8,
+        "paired_movable": 7,
+        "pair_weighted": 0.7478991596638656,
+        "partner_counts": {
+          "Umma": 7
+        }
+      },
+      "animals_verbs": {
+        "records": 20,
+        "groups": 3,
+        "pairs": 8,
+        "active": 1,
+        "observed": 0.1111111111111111,
+        "expected": 0.1111111111111111,
+        "excess": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "null_mean": 0.11111111111111113,
+        "null_interval": [
+          0.1111111111111111,
+          0.1111111111111111
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 0,
+        "paired_documents": 9,
+        "movable": 3,
+        "paired_movable": 3,
+        "pair_weighted": 0.25,
+        "partner_counts": {
+          "Umma": 3
+        }
+      },
+      "animals_across_years": {
+        "records": 88,
+        "groups": 11,
+        "pairs": 119,
+        "active": 5,
+        "observed": 0.40277777777777773,
+        "expected": 0.44537768994290733,
+        "excess": -0.04259991216512955,
+        "ci": [
+          -0.1414141414141414,
+          0.01866490996925781
+        ],
+        "null_mean": 0.44579837135630895,
+        "null_interval": [
+          0.40277777777777773,
+          0.49302810715854195
+        ],
+        "p_upper": 1.0,
+        "above": 1,
+        "below": 2,
+        "paired_documents": 59,
+        "movable": 10,
+        "paired_movable": 9,
+        "pair_weighted": 0.7058823529411765,
+        "partner_counts": {
+          "Umma": 11
+        }
+      },
+      "same_legend": {
+        "records": 164,
+        "groups": 18,
+        "pairs": 108,
+        "active": 3,
+        "observed": 0.31069604086845465,
+        "expected": 0.31197318007662833,
+        "excess": -0.0012771392081736893,
+        "ci": [
+          -0.0038314176245210683,
+          0.0
+        ],
+        "null_mean": 0.31196679310319275,
+        "null_interval": [
+          0.31069604086845465,
+          0.31452745849297575
+        ],
+        "p_upper": 1.0,
+        "above": 0,
+        "below": 1,
+        "paired_documents": 65,
+        "movable": 16,
+        "paired_movable": 6,
+        "pair_weighted": 0.5277777777777778,
+        "partner_counts": {
+          "Umma": 18
+        }
+      },
+      "specific_id": {
+        "records": 317,
+        "groups": 35,
+        "pairs": 254,
+        "active": 10,
+        "observed": 0.3554074493365562,
+        "expected": 0.3624881946781711,
+        "excess": -0.007080745341614906,
+        "ci": [
+          -0.042073498964803314,
+          0.01904761904761905
+        ],
+        "null_mean": 0.362215916620075,
+        "null_interval": [
+          0.3373122112413182,
+          0.3833163520280676
+        ],
+        "p_upper": 0.7448,
+        "above": 3,
+        "below": 3,
+        "paired_documents": 159,
+        "movable": 48,
+        "paired_movable": 22,
+        "pair_weighted": 0.4645669291338583,
+        "partner_counts": {
+          "Umma": 35
+        }
+      },
+      "same_format": {
+        "records": 317,
+        "groups": 32,
+        "pairs": 484,
+        "active": 10,
+        "observed": 0.33956563219987046,
+        "expected": 0.34876297343546747,
+        "excess": -0.009197341235597008,
+        "ci": [
+          -0.0342873659155079,
+          0.006956630118569658
+        ],
+        "null_mean": 0.34856076438623396,
+        "null_interval": [
+          0.3322871750742666,
+          0.36313027403259995
+        ],
+        "p_upper": 0.8072,
+        "above": 3,
+        "below": 5,
+        "paired_documents": 189,
+        "movable": 48,
+        "paired_movable": 23,
+        "pair_weighted": 0.48140495867768596,
+        "partner_counts": {
+          "Umma": 32
+        }
+      },
+      "later_year": {
+        "groups": 29,
+        "documents": 119,
+        "with_local_baseline": 299,
+        "seal": 0.3900241722383283,
+        "local_item": 0.387316776790461,
+        "ci_gain": [
+          -0.14190308254963427,
+          0.1373195626212867
+        ],
+        "by_document": [
+          0.4817927170868347,
+          0.42436974789915966
+        ]
+      }
+    }
+  }
+}

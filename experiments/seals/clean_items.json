@@ -1,0 +1,336 @@
+{
+  "first": {
+    "records": 1460,
+    "Drehem": 278,
+    "forward": {
+      "groups": 12,
+      "documents": 94,
+      "with_local_baseline": 264,
+      "seal": 0.3419263538748833,
+      "local_item": 0.12352941176470589,
+      "ci_gain": [
+        -0.0882160364145658,
+        0.5055555555555555
+      ],
+      "by_document": [
+        0.42819148936170215,
+        0.2925531914893617
+      ]
+    },
+    "all": {
+      "records": 1460,
+      "groups": 42,
+      "pairs": 4715,
+      "active": 16,
+      "observed": 0.512252869839435,
+      "expected": 0.5353023264222022,
+      "excess": -0.023049456582767216,
+      "ci": [
+        -0.08518202512706145,
+        0.032483448194144046
+      ],
+      "null_mean": 0.5353496590126144,
+      "null_interval": [
+        0.48592819393461084,
+        0.5821001269296384
+      ],
+      "p_upper": 0.8122,
+      "above": 7,
+      "below": 6,
+      "paired_documents": 305,
+      "movable": 576,
+      "paired_movable": 70,
+      "per_site": {
+        "Girsu": {
+          "groups": 3,
+          "active": 1,
+          "observed": 0.3333333333333333,
+          "expected": 0.48,
+          "excess": -0.14666666666666667,
+          "ci": [
+            -0.44,
+            0.0
+          ],
+          "null_mean": 0.479829299193172,
+          "null_interval": [
+            0.3333333333333333,
+            0.6666666666666666
+          ],
+          "p_upper": 1.0,
+          "above": 0,
+          "below": 1
+        },
+        "Nippur": {
+          "groups": 2,
+          "active": 0,
+          "observed": 1.0,
+          "expected": 1.0,
+          "excess": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "null_mean": 1.0,
+          "null_interval": [
+            1.0,
+            1.0
+          ],
+          "p_upper": 1.0,
+          "above": 0,
+          "below": 0
+        },
+        "Puzriš-Dagan": {
+          "groups": 15,
+          "active": 5,
+          "observed": 0.3721172291296625,
+          "expected": 0.31554634070126963,
+          "excess": 0.05657088842839287,
+          "ci": [
+            0.004991776856785742,
+            0.1305292217617262
+          ],
+          "null_mean": 0.3157287541186943,
+          "null_interval": [
+            0.2789623051115058,
+            0.34818314584566806
+          ],
+          "p_upper": 0.0002,
+          "above": 4,
+          "below": 0
+        },
+        "Umma": {
+          "groups": 22,
+          "active": 10,
+          "observed": 0.5878573680141514,
+          "expected": 0.650431936327884,
+          "excess": -0.06257456831373255,
+          "ci": [
+            -0.16457986295856694,
+            0.018107249868085623
+          ],
+          "null_mean": 0.6504212031440852,
+          "null_interval": [
+            0.5700346663112468,
+            0.7263380699295524
+          ],
+          "p_upper": 0.938,
+          "above": 3,
+          "below": 5
+        }
+      },
+      "pair_weighted": 0.46977730646871685,
+      "partner_counts": {
+        "Girsu": 3,
+        "Nippur": 2,
+        "Puzriš-Dagan": 15,
+        "Umma": 22
+      }
+    },
+    "Drehem_livestock": {
+      "records": 246,
+      "groups": 13,
+      "pairs": 1744,
+      "active": 5,
+      "observed": 0.43515788881476897,
+      "expected": 0.36597428451956454,
+      "excess": 0.06918360429520444,
+      "ci": [
+        0.005759742527060472,
+        0.1505976015147028
+      ],
+      "null_mean": 0.366447568880667,
+      "null_interval": [
+        0.3231066603441486,
+        0.40464798844800937
+      ],
+      "p_upper": 0.0002,
+      "above": 4,
+      "below": 0,
+      "paired_documents": 112,
+      "movable": 52,
+      "paired_movable": 40,
+      "per_site": {
+        "Puzriš-Dagan": {
+          "groups": 13,
+          "active": 5,
+          "observed": 0.43515788881476897,
+          "expected": 0.36597428451956454,
+          "excess": 0.06918360429520444,
+          "ci": [
+            0.005759742527060472,
+            0.15164027149321266
+          ],
+          "null_mean": 0.366447568880667,
+          "null_interval": [
+            0.3231066603441486,
+            0.40464798844800937
+          ],
+          "p_upper": 0.0002,
+          "above": 4,
+          "below": 0
+        }
+      },
+      "pair_weighted": 0.2815366972477064,
+      "partner_counts": {
+        "Puzriš-Dagan": 13
+      }
+    }
+  },
+  "second": {
+    "records": 330,
+    "Drehem": 84,
+    "forward": {
+      "groups": 5,
+      "documents": 54,
+      "with_local_baseline": 76,
+      "seal": 0.3833333333333333,
+      "local_item": 0.2416666666666667,
+      "ci_gain": [
+        0.03333333333333333,
+        0.25
+      ],
+      "by_document": [
+        0.7314814814814815,
+        0.48148148148148145
+      ]
+    },
+    "all": {
+      "records": 330,
+      "groups": 18,
+      "pairs": 525,
+      "active": 4,
+      "observed": 0.4217395734040643,
+      "expected": 0.42165410331859415,
+      "excess": 8.547008547008733e-05,
+      "ci": [
+        -0.006410256410256411,
+        0.006666666666666672
+      ],
+      "null_mean": 0.4218307027410428,
+      "null_interval": [
+        0.4106284622929532,
+        0.4260130776775686
+      ],
+      "p_upper": 0.8162,
+      "above": 1,
+      "below": 1,
+      "paired_documents": 127,
+      "movable": 48,
+      "paired_movable": 5,
+      "per_site": {
+        "Girsu": {
+          "groups": 3,
+          "active": 1,
+          "observed": 0.16666666666666666,
+          "expected": 0.16666666666666666,
+          "excess": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "null_mean": 0.16666666666666666,
+          "null_interval": [
+            0.16666666666666666,
+            0.16666666666666666
+          ],
+          "p_upper": 1.0,
+          "above": 0,
+          "below": 0
+        },
+        "Puzriš-Dagan": {
+          "groups": 6,
+          "active": 2,
+          "observed": 0.4525203075137801,
+          "expected": 0.4589305639240366,
+          "excess": -0.006410256410256411,
+          "ci": [
+            -0.019230769230769232,
+            0.0
+          ],
+          "null_mean": 0.45892158776983133,
+          "null_interval": [
+            0.4525203075137801,
+            0.46534082033429297
+          ],
+          "p_upper": 1.0,
+          "above": 0,
+          "below": 1
+        },
+        "Umma": {
+          "groups": 9,
+          "active": 1,
+          "observed": 0.4862433862433862,
+          "expected": 0.4817989417989417,
+          "excess": 0.004444444444444449,
+          "ci": [
+            0.0,
+            0.013333333333333345
+          ],
+          "null_mean": 0.48215812474664244,
+          "null_interval": [
+            0.46402116402116406,
+            0.4862433862433862
+          ],
+          "p_upper": 0.8162,
+          "above": 1,
+          "below": 0
+        }
+      },
+      "pair_weighted": 0.7142857142857143,
+      "partner_counts": {
+        "Girsu": 3,
+        "Puzriš-Dagan": 6,
+        "Umma": 9
+      }
+    },
+    "Drehem_livestock": {
+      "records": 84,
+      "groups": 6,
+      "pairs": 450,
+      "active": 2,
+      "observed": 0.4525203075137801,
+      "expected": 0.4589305639240366,
+      "excess": -0.006410256410256411,
+      "ci": [
+        -0.019230769230769232,
+        0.0
+      ],
+      "null_mean": 0.45892158776983133,
+      "null_interval": [
+        0.4525203075137801,
+        0.46534082033429297
+      ],
+      "p_upper": 1.0,
+      "above": 0,
+      "below": 1,
+      "paired_documents": 72,
+      "movable": 4,
+      "paired_movable": 3,
+      "per_site": {
+        "Puzriš-Dagan": {
+          "groups": 6,
+          "active": 2,
+          "observed": 0.4525203075137801,
+          "expected": 0.4589305639240366,
+          "excess": -0.006410256410256411,
+          "ci": [
+            -0.019230769230769232,
+            0.0
+          ],
+          "null_mean": 0.45892158776983133,
+          "null_interval": [
+            0.4525203075137801,
+            0.46534082033429297
+          ],
+          "p_upper": 1.0,
+          "above": 0,
+          "below": 1
+        }
+      },
+      "pair_weighted": 0.7177777777777777,
+      "partner_counts": {
+        "Puzriš-Dagan": 6
+      }
+    }
+  }
+}

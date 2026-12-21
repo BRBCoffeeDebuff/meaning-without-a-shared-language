@@ -7,7 +7,7 @@ import numpy as np
 from labels import dataset
 
 SEED=20261220
-def compare(rows,split=('site','time','g'),distinct='g',cross_year=False,sid='s',B=4999):
+def compare(rows,split=('site','time','g'),distinct='g',cross_year=False,sid='s',B=4999,contrast=False,disjoint=False):
     # Pair membership depends on the seal, good, and optional date, never on the target.
     groups=defaultdict(list);cells=defaultdict(list)
     for i,r in enumerate(rows):
@@ -16,7 +16,8 @@ def compare(rows,split=('site','time','g'),distinct='g',cross_year=False,sid='s'
     pairs={}
     for k,idx in sorted(groups.items()):
         p=[(i,j) for i,j in combinations(idx,2) if rows[i][distinct]!=rows[j][distinct] and
-           (not cross_year or rows[i]['time']!=rows[j]['time'])]
+           (not cross_year or rows[i]['time']!=rows[j]['time']) and
+           (not disjoint or rows[i]['mentions'].isdisjoint(rows[j]['mentions']))]
         if p:pairs[k]=p
     info=dict(records=len(rows),groups=len(pairs),pairs=sum(map(len,pairs.values())))
     if not pairs:return info
@@ -58,6 +59,16 @@ def compare(rows,split=('site','time','g'),distinct='g',cross_year=False,sid='s'
                 per_site={k:stats(np.array(sites)==k) for k in sorted(set(sites))},
                 pair_weighted=float(np.average(V[0],weights=list(map(len,pairs.values())))),
                 partner_counts=dict(Counter(sites)))
+    if contrast:
+        # Fixed follow-up on the two sites selected in the first panel.
+        x=np.array(sites)
+        j=x=='Puzriš-Dagan';k=x=='Umma'
+        assert j.any() and k.any()
+        delta=V-np.array(base)
+        gaps=delta[:,j].mean(1)-delta[:,k].mean(1)
+        boot=rng.choice(delta[0,j],(10000,j.sum())).mean(1)-rng.choice(delta[0,k],(10000,k.sum())).mean(1)
+        info['contrast']=dict(excess_difference=gaps[0],ci=np.quantile(boot,[.025,.975]).tolist(),
+                   p_upper=float((1+sum(gaps[1:]>=gaps[0]-1e-12))/(B+1)))
     return info
 
 def forecast(rows):
