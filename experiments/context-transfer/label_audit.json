@@ -1,0 +1,108 @@
+{
+  "catalog_types": 597,
+  "roles": {
+    "types": 125,
+    "catalog_overlap": 119,
+    "rows_story_columns_catalog": [
+      [
+        78,
+        8
+      ],
+      [
+        7,
+        26
+      ]
+    ],
+    "agreement": 0.8739495798319328
+  },
+  "roles_2plus": {
+    "types": 101,
+    "catalog_overlap": 97,
+    "rows_story_columns_catalog": [
+      [
+        69,
+        5
+      ],
+      [
+        5,
+        18
+      ]
+    ],
+    "agreement": 0.8969072164948454
+  },
+  "roles_80pct": {
+    "types": 119,
+    "catalog_overlap": 115,
+    "rows_story_columns_catalog": [
+      [
+        85,
+        5
+      ],
+      [
+        6,
+        19
+      ]
+    ],
+    "agreement": 0.9043478260869565
+  },
+  "Shipwrecked": {
+    "types": 213,
+    "positions": 3695,
+    "eligible_types": 137,
+    "eligible_occurrences": 2460,
+    "mixed_types": 12,
+    "mixed_occurrences": 313,
+    "eligible_types_in_catalog": 127,
+    "occurrence_rows_story_columns_catalog": [
+      [
+        2109,
+        42
+      ],
+      [
+        87,
+        111
+      ]
+    ],
+    "catalog_balanced_accuracy": 0.7705401293267402
+  },
+  "Westcar": {
+    "types": 266,
+    "positions": 9894,
+    "eligible_types": 186,
+    "eligible_occurrences": 6696,
+    "mixed_types": 23,
+    "mixed_occurrences": 1824,
+    "eligible_types_in_catalog": 163,
+    "occurrence_rows_story_columns_catalog": [
+      [
+        5966,
+        124
+      ],
+      [
+        202,
+        250
+      ]
+    ],
+    "catalog_balanced_accuracy": 0.7663680485926443
+  },
+  "pooled": {
+    "types": 308,
+    "positions": 13589,
+    "eligible_types": 210,
+    "eligible_occurrences": 9156,
+    "mixed_types": 29,
+    "mixed_occurrences": 2535,
+    "eligible_types_in_catalog": 185,
+    "occurrence_rows_story_columns_catalog": [
+      [
+        8075,
+        166
+      ],
+      [
+        289,
+        361
+      ]
+    ],
+    "catalog_balanced_accuracy": 0.7676207144390617
+  }
+}

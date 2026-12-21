@@ -1,0 +1,204 @@
+{
+  "Maya": {
+    "pooled": {
+      "covered_uses": [
+        7820,
+        649
+      ],
+      "covered_types": 183,
+      "covered_groups": 183,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9864503771985003,
+          "log_ap": 0.23739310025997815,
+          "macro_ap": 0.6119217387292392
+        },
+        "size": {
+          "phon_ap": 0.9849394280105358,
+          "log_ap": 0.2213526265659097,
+          "macro_ap": 0.6031460272882228
+        },
+        "context": {
+          "phon_ap": 0.9857299931683366,
+          "log_ap": 0.2302287880350813,
+          "macro_ap": 0.607979390601709
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.016793032475852673,
+        0.016932886575085685
+      ],
+      "available_uses": [
+        8271,
+        885
+      ]
+    },
+    "Shipwrecked": {
+      "covered_uses": [
+        2086,
+        198
+      ],
+      "covered_types": 122,
+      "covered_groups": 122,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9876558415394879,
+          "log_ap": 0.33276409878055574,
+          "macro_ap": 0.6602099701600218
+        },
+        "size": {
+          "phon_ap": 0.9871978660891945,
+          "log_ap": 0.3415481519330521,
+          "macro_ap": 0.6643730090111233
+        },
+        "context": {
+          "phon_ap": 0.9877369873219722,
+          "log_ap": 0.3386702095089017,
+          "macro_ap": 0.663203598415437
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.019620625109859104,
+        0.033450105143456275
+      ],
+      "available_uses": [
+        2161,
+        299
+      ]
+    },
+    "Westcar": {
+      "covered_uses": [
+        5734,
+        451
+      ],
+      "covered_types": 164,
+      "covered_groups": 164,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9861753011433501,
+          "log_ap": 0.21782322359246398,
+          "macro_ap": 0.601999262367907
+        },
+        "size": {
+          "phon_ap": 0.9842895917225735,
+          "log_ap": 0.19697526145090521,
+          "macro_ap": 0.5906324265867393
+        },
+        "context": {
+          "phon_ap": 0.9851966268448705,
+          "log_ap": 0.20940759015983051,
+          "macro_ap": 0.5973021085023505
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.019992911084164934,
+        0.015409804368462312
+      ],
+      "available_uses": [
+        6110,
+        586
+      ]
+    }
+  },
+  "LinearB": {
+    "pooled": {
+      "covered_uses": [
+        7820,
+        649
+      ],
+      "covered_types": 183,
+      "covered_groups": 183,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9864503771985003,
+          "log_ap": 0.23739310025997815,
+          "macro_ap": 0.6119217387292392
+        },
+        "size": {
+          "phon_ap": 0.8689488852047195,
+          "log_ap": 0.10282549572018251,
+          "macro_ap": 0.485887190462451
+        },
+        "context": {
+          "phon_ap": 0.8719335368390947,
+          "log_ap": 0.08470960964712497,
+          "macro_ap": 0.4783215732431098
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.19246559857690004,
+        -0.07788326010240618
+      ],
+      "available_uses": [
+        8271,
+        885
+      ]
+    },
+    "Shipwrecked": {
+      "covered_uses": [
+        2086,
+        198
+      ],
+      "covered_types": 122,
+      "covered_groups": 122,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9876558415394879,
+          "log_ap": 0.33276409878055574,
+          "macro_ap": 0.6602099701600218
+        },
+        "size": {
+          "phon_ap": 0.8410337788427713,
+          "log_ap": 0.08810011549751598,
+          "macro_ap": 0.46456694717014363
+        },
+        "context": {
+          "phon_ap": 0.843575962949335,
+          "log_ap": 0.05992300889952426,
+          "macro_ap": 0.45174948592442965
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.28805460842533326,
+        -0.13514927169241667
+      ],
+      "available_uses": [
+        2161,
+        299
+      ]
+    },
+    "Westcar": {
+      "covered_uses": [
+        5734,
+        451
+      ],
+      "covered_types": 164,
+      "covered_groups": 164,
+      "scores": {
+        "frequency": {
+          "phon_ap": 0.9861753011433501,
+          "log_ap": 0.21782322359246398,
+          "macro_ap": 0.601999262367907
+        },
+        "size": {
+          "phon_ap": 0.8802914783556719,
+          "log_ap": 0.11591691868373716,
+          "macro_ap": 0.49810419851970456
+        },
+        "context": {
+          "phon_ap": 0.883453009692706,
+          "log_ap": 0.09785282681550762,
+          "macro_ap": 0.49065291825410684
+        }
+      },
+      "ci_context_minus_frequency": [
+        -0.1767293967590981,
+        -0.05318893312231373
+      ],
+      "available_uses": [
+        6110,
+        586
+      ]
+    }
+  }
+}
