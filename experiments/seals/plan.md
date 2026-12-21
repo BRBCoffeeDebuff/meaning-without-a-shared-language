@@ -1,0 +1,19 @@
+# New tests of repeated seal associations
+
+Written after inspecting Study 195, aggregate source availability, and a handful of training examples. The result for the new panel is unknown. This is a time-stamped exploratory plan. No independent steward has screened the data. Earlier work may use other parts of the same corpus.
+
+## Main question
+
+In Ur III accounts, does a recurring catalogued seal association predict the written administrative formula even when the item changes? Record what survives accounting for commodity, find attribution and time. A positive result may reflect scribal or administrative specialization. A seal number can identify a composite legend. It need not identify a unique die, official, person or institution.
+
+Use the pinned August 2022 CDLI records with explicit seal blocks and a single usable numbered S association. Drop all 1,422 Study 195 Sumerian documents and all 263 associated S roots from the evaluation. Exclude missing or uncertain sites, require a dated reign and regnal year, omit envelope and seal lines, and use only the main body. Discard exact duplicated normalized bodies after the first by P number. Use one item label from the first unambiguous numbered line with a recognized good in the study vocabulary. Give the stricter single-item subset and the cross-family subset separately. Use exact tokens in the transliteration. No inferred readings of damaged signs.
+
+The formula is the set of expressions found in the body among kiszib3, szu ba-ti, i3-dab5, ba-an-ti, ba-zi, zi-ga, mu-kux(DU), giri3 and ugula, taken from the earlier study. Require at least one. These are observable textual conventions. They can include a seal reference and roles as well as transaction verbs. Report the fraction of the sample reached and sensitivity to removing kiszib3. Avoid equating the target with an independently verified event.
+
+For each site and S root, compare document pairs with *different* recognized goods. Compute their fraction with the same formula, then average groups equally. Primary control randomizes formula labels within the exact same site, reign, year and commodity, including singletons and keeping the eligible rows and all pairs fixed. Use 4,999 draws and a one-sided upper tail with the plus-one correction. Give a 95% group bootstrap interval for the observed minus average null value, conditional on this corpus. Require at least 30 contributing groups, a positive lower limit and p below .025. Show separate results for the largest sites. No search for a favorable vocabulary or time bin. A small sample or failed comparison stays in the report.
+
+Also examine stronger controls including publication grouping, separated years, omission of seal wording, single recognized commodity, and separate commodity families. Give the number of observations that can actually move under tight restrictions. Assess whether a previous use of the same seal gives better predictions than local base rates in a later regnal year. Results other than the primary comparison are exploratory. If a result depends on an archive or marker, name it.
+
+## Secondary test of an alternative explanation
+
+In a different archive, assess whether repeated seal groupings predict Hallock's Persepolis text classes when changing goods after removing all Study 195 tablets. Use the additional known seal impressions tabulated in the Garrison and Root Volume I study register. Treat companions outside the focal volume separately, cluster by tablet where needed, use explicit IDs only and never number magnitude as a predictor. Check physical placement and omit the well-known J, Q and T protocols. Shared archive and selective publication remain important limitations. A null result, too little coverage, or dependence on one protocol is informative. No claim of common semantics follows from agreement between archives.
