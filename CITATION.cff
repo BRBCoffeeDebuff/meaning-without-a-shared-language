@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this version as an exploratory research repository; cite primary corpus editions and prior literature separately."
+title: "Meaning Without a Shared Language: Cross-Writing-Tradition Semantic Inference"
+type: dataset
+authors:
+  - name: "BRBCoffeeDebuff (research project)"
+version: "0.1.0"
+date-released: 2026-12-20
+abstract: "Exploratory aggregate results and a proposed independent writing-tradition benchmark; no verified Indus decipherment."
