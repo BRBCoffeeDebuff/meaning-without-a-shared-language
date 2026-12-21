@@ -1,0 +1,40 @@
+{
+  "candidate_records": 427,
+  "prior_unique_streams": 1561,
+  "prior_occakk_sha256": [
+    "8d85142778fd7d4766efb1c407e216186a57d57c984000fb6f040af431110cab",
+    "92bb962545166d12ed52c6f6d85dc6eedca86c238573b15f741070454b3c84fd",
+    "5c0722dd61bc656fc91e491dfba5a556981442b872e71121d056b2d4627d5545",
+    "25e8965258319003ac28f462694f1239b741bd56ca8a5a6af502e100c4bbf76c"
+  ],
+  "documents": 382,
+  "tokens": 132963,
+  "types": 324,
+  "counts": {
+    "0": 91228,
+    "1": 20429,
+    "unlabeled": 21306
+  },
+  "labeled_tokens": 111657,
+  "mixed_types": 214,
+  "mixed_labeled_tokens": 106920,
+  "used_texts_by_volume": {
+    "rinap4": 91,
+    "rinap2": 66,
+    "rinap1": 42,
+    "rinap3": 123,
+    "rinap5": 60
+  },
+  "exclusions": {
+    "no_retained_signs": 37,
+    "duplicate_prior_rinap": 3,
+    "duplicate_rinap": 5
+  },
+  "largest_ten_tokens": 57233,
+  "longest_text_tokens": 10097,
+  "output_sha256": {
+    "manifest.tsv": "81482be1017b6b5717f06196e45b90d9af7dd5d660b2ae77e6fe72533057dcf6",
+    "occakk.tsv": "099be515dde512ba97cec89a63016836510f0bdd30f6e725e43fba6218d9e97f",
+    "excluded.tsv": "1251576e41684a6d9dcaa91bc3aea3423e6227431f36587ce47c92ad5dfab28f"
+  }
+}

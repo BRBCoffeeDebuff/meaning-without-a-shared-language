@@ -1,4 +1,4 @@
-"""Acquire the fixed RINAP sample and deduplicate against the three SAA panels.
+"""Acquire a hash-ordered RINAP panel, excluding exact repeats in previous panels.
 
 This script is standalone. It uses the original cuneiform.py parser functions
 verbatim, plus an independent sample frame of composite royal inscriptions.
@@ -90,7 +90,9 @@ def write(path, header, rows):
         out.writerows(rows)
 
 
-def frame(manifest):
+def frame(manifest, start=0, count=400):
+    if not (0 <= start < start + count <= 827):
+        raise ValueError("Invalid sample range")
     if manifest:
         with manifest.open(encoding='utf8') as f:
             reader = csv.DictReader(f, delimiter='\t')
@@ -105,8 +107,8 @@ def frame(manifest):
                    if re.fullmatch(r'raw_data/rinap/rinap[1-5]/Q\d+\.json', e['path'])]
         if len(entries) != 827 or len({Path(e[0]).stem for e in entries}) != 827:
             raise ValueError('Unexpected RINAP frame')
-        rows = sorted(entries, key=key)[:400]
-    if len(rows) != 400 or rows != sorted(rows, key=key):
+        rows = sorted(entries, key=key)[start:start + count]
+    if len(rows) != count or rows != sorted(rows, key=key):
         raise ValueError('Unexpected sample size or order')
     if any(not re.fullmatch(r'raw_data/rinap/rinap[1-5]/Q\d+\.json', e[0]) for e in rows):
         raise ValueError('Invalid RINAP path')
@@ -127,26 +129,37 @@ def read_previous(roots):
                 seq.append(row['sign'])
         for doc, stream in streams.items():
             if doc in prior_ids or tuple(stream) in seen:
-                raise ValueError(f'Duplicate across SAA panels at {doc}')
+                raise ValueError(f'Duplicate across prior panels at {doc}')
             prior_ids.add(doc)
             seen[tuple(stream)] = doc
-    if len(seen) != 1192:
+    if sum(k.startswith('P') for k in prior_ids) != 1192:
         raise ValueError('Expected 1,192 prior SAA texts')
     return prior_ids, seen, checksums
 
 
-def prepare(manifest, roots, out, workers):
+def prepare(manifest, roots, out, workers, start=0):
+    if len(roots) != (4 if start else 3):
+        raise ValueError('Supply three SAA panels and, for the extension, the first royal panel')
+    if out.resolve() in {p.resolve() for p in roots}:
+        raise ValueError('Output must differ from all previous panels')
+    if start:
+        combined = frame(roots[3]/'manifest.tsv', 0, start) + manifest
+        if combined != sorted(combined, key=key) or len({Path(p).stem for p, _ in combined}) != len(combined):
+            raise ValueError('Invalid combined RINAP sample order or repeated Q-number')
     out.mkdir(parents=True, exist_ok=True)
     raw = out/'raw'
     raw.mkdir(exist_ok=True)
     ids, seen, checksums = read_previous(roots)
     prior = set(seen)
+    if start == 400 and len(prior) != 1561:
+        raise ValueError('Expected 1,561 distinct SAA and first-panel RINAP texts')
     rows, excluded = [], []
     roles, by_sign = Counter(), defaultdict(Counter)
     n_volume, lengths = Counter(), []
     with ThreadPoolExecutor(max_workers=workers) as pool:
         for i, obj in enumerate(pool.map(lambda e: cached(e, raw), manifest)):
             entry = Path(manifest[i][0])
+            i += start
             unit = entry.stem
             if unit in ids:
                 raise ValueError('Repeated document identifier')
@@ -160,7 +173,12 @@ def prepare(manifest, roots, out, workers):
                 excluded.append((i, unit, 'no_retained_signs', ''))
                 continue
             if keyseq in seen:
-                reason = 'duplicate_saa' if keyseq in prior else 'duplicate_rinap'
+                if keyseq not in prior:
+                    reason = 'duplicate_rinap'
+                elif seen[keyseq].startswith('P'):
+                    reason = 'duplicate_saa'
+                else:
+                    reason = 'duplicate_prior_rinap'
                 excluded.append((i, unit, reason, seen[keyseq]))
                 continue
             seen[keyseq] = unit
@@ -170,7 +188,7 @@ def prepare(manifest, roots, out, workers):
                 rows.append((unit, pos, k, role))
                 roles['unlabeled' if role is None else str(role)] += 1
                 by_sign[k][role] += 1
-    if len(lengths) + len(excluded) != 400:
+    if len(lengths) + len(excluded) != len(manifest):
         raise ValueError('Incorrect sample accounting')
     write(out/'manifest.tsv', ['path','git_blob_sha1'], manifest)
     write(out/'occakk.tsv', ['unit','pos','sign','role'], rows)
@@ -192,9 +210,12 @@ def prepare(manifest, roots, out, workers):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser()
-    p.add_argument('--saa', nargs=3, type=Path, required=True)
-    p.add_argument('--output', type=Path, default=Path('royal'))
+    p.add_argument('--saa', '--prior', nargs='+', type=Path, required=True)
+    p.add_argument('--start', type=int, default=0)
+    p.add_argument('--count', type=int, default=400)
+    p.add_argument('--output', type=Path)
     p.add_argument('--manifest', type=Path)
     p.add_argument('--workers', type=int, default=4)
     a = p.parse_args()
-    prepare(frame(a.manifest), a.saa, a.output, a.workers)
+    out = a.output or Path('royal2' if a.start else 'royal')
+    prepare(frame(a.manifest, a.start, a.count), a.saa, out, a.workers, a.start)
