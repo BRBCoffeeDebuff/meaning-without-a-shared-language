@@ -1,0 +1,877 @@
+pf,class,identifiers,layout
+PF9,A,321 5,left right+upper+bottom+reverse
+PF10,A,149 323,left upper+bottom+reverse
+PF13,A,326,left+reverse
+PF14,A,58 59,left reverse
+PF15,A,2,left+reverse
+PF17,A,328s 329,left reverse
+PF22,A,167 331,left upper+reverse
+PF25,A,52 62,left reverse
+PF26,A,1644 334,left upper+reverse
+PF31,A,337 338,bottom left+upper+reverse
+PF33,A,341 342,left reverse
+PF35,A,344,left+reverse
+PF37,A,232 40,left reverse
+PF46,A,17,left+reverse
+PF47,A,17 357,left reverse
+PF48,A,17 358,left reverse
+PF55,A,361,left+reverse
+PF56,A,163 362,left reverse
+PF58,B,31 363,left upper
+PF59,B,31 364 92,left reverse upper
+PF60,B,31 366,left+reverse upper
+PF62,B,31 92,left upper
+PF63,B,31 370 92,left reverse upper
+PF64,B,366 372 373,left reverse upper
+PF69,B,31 92,left upper
+PF71,B,31 366,left upper+reverse
+PF72,B,380 50* 94,left reverse upper
+PF76,B,1645 381,left upper+reverse
+PF78,B,58 59,left reverse
+PF79,B,58,left+reverse
+PF80,B,58 59,left reverse
+PF81,B,58 59,left reverse
+PF82,B,58,reverse
+PF83,B,10 239,left reverse
+PF85,B,384s 385 55,left reverse reverse
+PF87,B,10 239,left reverse
+PF93,B,241 396,left right+upper+reverse
+PF94,B,241 396,left upper+reverse
+PF95,B,141 399 72,left reverse reverse
+PF98,B,296* 297,left reverse
+PF99,B,296* 297,left+reverse reverse
+PF100,B,191 33,left upper+bottom+obverse+reverse
+PF103,B,191 33,left upper+bottom+obverse+reverse
+PF105,B,132 413,left reverse
+PF106,B,181* 414,left reverse
+PF107,B,385 415s 417,left reverse upper
+PF108,B,154 158,left reverse
+PF109,B,154 158,left reverse
+PF110,B,418 419,bottom+reverse left
+PF113,B,2,left+reverse
+PF114,B,217,left+upper
+PF115,B,217,left+reverse
+PF117,B,232 40,left reverse
+PF118,B,232 40,left reverse
+PF120,B,426 427 99,bottom left reverse
+PF121,B,428 429 430 431 99,bottom left reverse reverse upper
+PF124,B,434 435,left reverse
+PF128,B,65 86,left upper+bottom+reverse
+PF129,B,65 86,left reverse
+PF130,B,439 65,bottom+reverse left
+PF131,B,65 86,left reverse
+PF134,B,58 59,left reverse
+PF137,B,447 67,left reverse
+PF145,C1,260,left+upper
+PF146,C1,153 260,left upper
+PF147,C1,153 260,left upper
+PF148,C1,153 260,left upper+reverse
+PF150,C1,454 60,left upper+reverse
+PF152,C1,34 60,left reverse
+PF153,C1,34 60,left reverse
+PF154,C1,102 60,left upper+reverse
+PF155,C1,102 60,left upper+reverse
+PF156,C1,102 60,left reverse
+PF162,C1,123* 171 172,left reverse reverse
+PF163,C1,123* 171 172 460 461,bottom+obverse left reverse reverse upper
+PF164,C1,123* 462 463 464 465,bottom+reverse left obverse reverse upper+reverse
+PF169,C1,13 34 8,left reverse upper
+PF170,C1,13 34 8,left reverse reverse
+PF171,C1,13 34 8,left reverse reverse
+PF172,C1,13 34 8,left reverse reverse
+PF173,C1,13 34 8,left reverse reverse
+PF174,C1,13 34 8,left reverse reverse
+PF175,C1,13 34 8,left reverse reverse
+PF200,C1,477 478 64* 99,left reverse reverse upper
+PF201,C1,228 99,bottom+reverse left+reverse
+PF203,C1,480 481,left upper+reverse
+PF206,C1,197 198,bottom+reverse left
+PF207,C1,197 198,left upper+bottom+reverse
+PF220,C1,123* 230 306 307,bottom+reverse left obverse upper+reverse
+PF221,C1,123* 230 306 307,left obverse reverse upper+reverse
+PF223,C1,494 495,left upper+bottom+reverse
+PF224,C1,496 497 498,left reverse right
+PF225,C1,493 499s 501,left reverse upper
+PF226,C1,502 503 504 99,left reverse reverse reverse
+PF230,C1,65,left+reverse
+PF231,C1,57*,left+upper+reverse
+PF233,C2,513,left+right+upper+reverse
+PF234,C2,514 57*,left+reverse reverse
+PF235,C2,131,left+right+upper+bottom+reverse
+PF236,C2,514,left+reverse
+PF237,C2,57*,left+upper+reverse
+PF239,C2,131 516 57*,left reverse reverse
+PF240,C2,103*,left+bottom+reverse
+PF241,C2,79,left+reverse
+PF242,C2,57*,left+right+upper+reverse
+PF245,C2,79,left+reverse
+PF247,C2,9*,left+right+upper+reverse
+PF248,C2,103*,left+bottom+reverse
+PF249,C2,131,left+right+upper+reverse
+PF250,C2,79,left+reverse
+PF251,C2,79,left+right+upper+reverse
+PF253,C2,9*,left+reverse
+PF255,C2,103*,left+reverse
+PF256,C2,523* 524,left+reverse upper+reverse
+PF257,C2,514,left+upper+reverse
+PF258,C2,103*,left+upper+reverse
+PF260,C3,180,left+upper+reverse
+PF261,C3,180,left+upper+reverse
+PF262,C3,79,left+reverse
+PF267,C4,9*,left+right+upper+reverse
+PF268,C4,9*,left+right+upper+obverse+reverse
+PF271,C4,526* 527,left+upper reverse
+PF273,C4,9*,left+right+upper+reverse
+PF274,C5,149 150,left upper+reverse
+PF275,C5,149 150,left reverse
+PF276,C5,149 150,left reverse
+PF277,C5,20 53,left reverse
+PF284,C6,65 86,left reverse
+PF291,C6,536,left+upper+reverse
+PF293,C6,538,left+upper+reverse
+PF296,C6,52 62,left upper+reverse
+PF303,D,17 546,left reverse
+PF304,D,547 548,left reverse
+PF305,D,20 53,left reverse
+PF310,D,552 553,left reverse
+PF311,D,20 53,left reverse
+PF312,D,554 555 556,left reverse reverse
+PF313,D,24 557,left upper+bottom+obverse+reverse
+PF317,D,79,upper
+PF326,D,141 399 72 90,left reverse reverse upper+bottom
+PF328,D,233,left+reverse
+PF329,D,233,left+upper+reverse
+PF330,D,284*,left+reverse
+PF331,D,57*,left+upper
+PF333,D,584*,obverse
+PF336,E,234 48,left reverse
+PF339,E,17 590,left reverse
+PF340,E,234 48,left reverse
+PF346,E,1673 594,left reverse
+PF348,E,137 24,left reverse
+PF349,E,18 596,left reverse
+PF350,E,24 598,left reverse
+PF352,E,20 53,left reverse
+PF356,E,190 29,left reverse
+PF357,E,190 29,left upper+reverse
+PF358,E,29 606,left upper+reverse
+PF361,E,52 611,left upper+reverse
+PF364,E,154 614,left upper+reverse
+PF376,E,632 633,left upper+reverse
+PF382,E,6,left
+PF383,E,6,left
+PF388,E,43*,left+reverse
+PF397,E,36*,left+reverse
+PF398,E,36*,left+reverse
+PF399,E,36*,left+upper+reverse
+PF403,E,4*,left+upper+reverse
+PF404,E,4*,left+reverse
+PF405,E,4*,left+right+upper+reverse
+PF406,E,4*,left+right+upper+reverse
+PF408,E,18 648s,left reverse
+PF409,E,1*,left+right+upper+reverse
+PF410,E,1*,left+right+reverse
+PF411,E,1*,left+upper+reverse
+PF412,E,1*,left+reverse
+PF425,E,349 659 80,left reverse reverse
+PF430,E,98*,left+upper+reverse
+PF432,F,122 669,left reverse
+PF434,F,29 671*,left reverse
+PF435,F,15 29,left reverse
+PF436,F,15 673,left reverse
+PF439,F,677* 678,left upper+bottom+reverse
+PF442,F,2,left+reverse
+PF444,F,42 684,left reverse
+PF445,F,148 39s,left upper+bottom+reverse
+PF446,F,39s 685,left reverse
+PF448,F,313 54*,left reverse
+PF451,F,188* 26,left reverse
+PF453,F,687,reverse
+PF460,F,69 690,left reverse
+PF465,F,2,reverse
+PF466,F,2,left+bottom+reverse
+PF467,F,100 695,left reverse
+PF468,F,100 696,left reverse
+PF475,F,132 701s,left reverse
+PF482,F,708 709,left upper+reverse
+PF484,F,35* 67,left reverse
+PF486,F,39s 714,left reverse
+PF490,F,718 719,left reverse
+PF492,F,720,left+reverse
+PF502,F,731 732,left reverse
+PF506,F,5 54*,left reverse
+PF507,F,43*,left+reverse
+PF510,F,185 737,left reverse
+PF513,F,5 740,left reverse
+PF515,F,32*,left+upper+bottom+reverse
+PF522,F,122 255,left reverse
+PF524,F,702 749,left upper+reverse
+PF537,F,24 68,left obverse+reverse
+PF540,F,2,left+upper+bottom+reverse
+PF541,F,18 68,left upper+bottom+reverse
+PF542,F,2,left+reverse
+PF544,F,2,left+reverse
+PF548,G,769*,left+reverse
+PF550,G,20 53,left reverse
+PF551,G,195 29,left upper+reverse
+PF553,G,15 29,left reverse
+PF554,G,29 772,left upper+reverse
+PF555,G,29 689,left reverse
+PF556,G,774,left+reverse
+PF558,G,54* 776,left reverse
+PF560,G,778,left+reverse
+PF563,G,148 39s,left reverse
+PF565,G,781,left+reverse
+PF567,G,782 783 784,left reverse upper
+PF572,G,167 45*,left reverse
+PF575,G,5 54*,left reverse
+PF576,G,151 5,left upper+reverse
+PF577,G,151 5,left reverse
+PF580,G,43*,left+reverse
+PF585,G,2,left+reverse
+PF590,G,151 799,left right+upper
+PF595,G,24 802,left obverse
+PF598,G,2,left+reverse
+PF601,G,148 39s,bottom+reverse left
+PF606,G,39s 813*,bottom+reverse left
+PF608,G,815*,left+upper+reverse
+PF610,G,818,left+reverse
+PF611,G,819,left+reverse
+PF613,G,2,left+bottom
+PF624,G,328s 329,left reverse
+PF626,G,731 732,left reverse
+PF627,G,100 831,left reverse
+PF629,G,167 45*,bottom+reverse left
+PF634,G,122 255,left reverse
+PF644,G,841 842 843,left reverse upper
+PF645,G,844,left+reverse
+PF648,G,848* 849,left obverse+reverse
+PF650,G,258s 851,left reverse
+PF653,G,43*,left+reverse
+PF654,H,9*,left+right+upper+reverse
+PF655,H,9*,left+right+upper+reverse
+PF656,H,9*,left+right+upper+reverse
+PF657,H,9*,left+right+upper
+PF658,H,9*,left+right+upper+reverse
+PF659,H,9*,left+right+upper+reverse
+PF660,H,9*,left+right+upper
+PF661,H,9*,left+right+upper+reverse
+PF662,H,9*,left+right+upper+reverse
+PF664,H,9*,left+right+upper
+PF665,H,16*,left+right+upper
+PF666,H,9*,left+right+upper+reverse
+PF667,H,16*,left+right+upper+reverse
+PF668,H,16*,left+right+upper+reverse
+PF669,H,16*,left+right+upper
+PF682,H,146 40,left reverse
+PF683,H,146 17,bottom+reverse left
+PF684,H,17 852s,left reverse
+PF685,H,10 853,left reverse
+PF686,H,49,left+upper+reverse
+PF687,H,49 856,left upper+reverse
+PF691,J,859*,left+reverse
+PF697,J,7*,left+right+upper+reverse
+PF698,J,7*,left+upper+reverse
+PF699,J,66c* 7*,left+right+upper reverse
+PF700,J,66c* 7*,left+right+upper reverse
+PF701,J,66a* 7*,left+right reverse
+PF702,J,66a* 7*,left+right+upper+bottom reverse
+PF703,J,66b* 7*,left+right+upper reverse
+PF704,J,66b* 7*,left+right+upper reverse
+PF705,J,7*,left+bottom+reverse
+PF706,J,7*,left+right+upper+reverse
+PF707,J,7*,left+upper+reverse
+PF708,J,7*,left+upper+reverse
+PF709,J,7*,left+upper+reverse
+PF710,J,2,left
+PF711,J,7*,left+right+bottom+reverse
+PF712,J,7*,left+upper+reverse
+PF713,J,7*,left+reverse
+PF714,J,7*,left+upper+bottom+reverse
+PF715,J,7*,left+right+upper+bottom+reverse
+PF716,J,7*,left+upper+bottom+reverse
+PF717,J,7*,left+reverse
+PF718,J,7*,left+right+upper+bottom+reverse
+PF719,J,7*,left+reverse
+PF720,J,7*,left+upper+bottom+reverse
+PF721,J,7*,left+right+upper+bottom+reverse
+PF722,J,7*,left+right+upper+bottom+obverse+reverse
+PF724,J,7*,left+upper+reverse
+PF725,J,7*,left+reverse
+PF726,J,7*,left+reverse
+PF727,J,7*,left+reverse
+PF730,J,38,left+upper+bottom+reverse
+PF731,J,38,left+upper+bottom+reverse
+PF732,J,38,left+right+upper+reverse
+PF733,J,38,left+upper+reverse
+PF734,J,38,left+upper+reverse
+PF745,K1,111 20,left reverse
+PF746,K1,111 20,left reverse
+PF747,K1,111 20,left reverse
+PF748,K1,111 20,left reverse
+PF749,K1,201 867s,left reverse
+PF759,K1,881s 882,left reverse
+PF760,K1,883* 884,left upper+reverse
+PF761,K1,145 885,left upper+reverse
+PF763,K1,145 885,left reverse
+PF770,K1,895 896,left upper
+PF773,K1,900s 901 902,left reverse reverse
+PF782,K2,39s 73*,left reverse
+PF785,K2,10 49,left reverse
+PF786,K2,912 913,left reverse
+PF788,K2,24 916,left reverse
+PF789,K2,6,left
+PF796,K3,202 246,left upper+reverse
+PF798,K3,186s 29,left reverse
+PF804,K3,4*,left+upper
+PF808,K3,1*,left+upper+reverse
+PF809,K3,1*,left+right+upper+reverse
+PF814,K3,939 940,left upper+reverse
+PF816,K3,6 943,left reverse
+PF818,K3,944,left+reverse
+PF819,K3,236 945,bottom+reverse left
+PF821,K3,36*,left+reverse
+PF824,K3,536,left+reverse
+PF825,K3,162,reverse
+PF826,K3,21 952,left obverse
+PF832,K3,2,left+reverse
+PF834,K3,1685 959s 960,left+reverse reverse upper
+PF835,K3,141 399 72 90,bottom left reverse upper+reverse
+PF836,K3,141 399 72 90,bottom left reverse upper+reverse
+PF837,K3,141 399 72 90,bottom+obverse left reverse upper+reverse
+PF838,K3,141 399 72 90,bottom left reverse upper+reverse
+PF839,K3,141 399 72 90,bottom left reverse upper+reverse
+PF840,K3,141 399 72,bottom left reverse
+PF842,K3,136 964,left reverse
+PF847,L1,4*,left+upper+reverse
+PF848,L1,970,left
+PF849,L1,36*,left+reverse
+PF854,L1,6 971,left upper+reverse
+PF855,L1,6,left
+PF857,L1,6 972,left upper+reverse
+PF858,L1,6,left
+PF859,L1,818,left+upper
+PF863,L1,1*,left+right+reverse
+PF864,L1,113*,left+upper
+PF865,L1,113*,left
+PF870,L1,30,left+upper+reverse
+PF871,L1,1*,left+right+upper
+PF872,L1,1*,left+right+upper
+PF873,L1,4*,left+right+upper+reverse
+PF874,L1,4*,left+upper+reverse
+PF875,L1,4*,left+upper+reverse
+PF876,L1,4*,left+upper+reverse
+PF877,L1,1*,left+upper+reverse
+PF878,L1,1*,left+right+upper+reverse
+PF879,L1,113*,left+upper+reverse
+PF880,L1,1*,left+right+upper+reverse
+PF881,L1,1*,left+upper+reverse
+PF882,L1,1*,left+upper
+PF883,L1,1*,left+right+upper+reverse
+PF884,L1,1*,left+right+upper
+PF885,L1,1*,left+right+upper+reverse
+PF886,L1,1*,left+right+upper
+PF887,L1,1*,left+right+reverse
+PF888,L1,1*,left+right+upper+reverse
+PF889,L1,1*,left+right
+PF890,L1,1*,left+right+upper
+PF891,L1,1*,left+right+upper+reverse
+PF892,L1,1*,left+upper
+PF893,L1,1*,left+right
+PF894,L1,1*,left+right+upper+reverse
+PF895,L1,1*,left+right+reverse
+PF897,L1,1*,left+right+upper
+PF898,L1,1*,left+upper+reverse
+PF899,L1,1*,left+upper
+PF900,L1,1*,left+upper+reverse
+PF901,L1,1*,left+right+upper+reverse
+PF902,L1,1*,left+right
+PF903,L1,1*,left+reverse
+PF904,L1,1*,left+right+upper
+PF905,L1,1*,left+right+reverse
+PF906,L1,1*,left+right+upper+reverse
+PF907,L1,1*,left+reverse
+PF908,L1,1*,left+right+reverse
+PF915,L1,4*,left+upper+reverse
+PF916,L1,4*,left+upper+reverse
+PF917,L1,4*,left+reverse
+PF918,L1,4*,left+upper+reverse
+PF919,L1,4*,left+upper+reverse
+PF920,L1,4*,left+upper+reverse
+PF921,L1,4*,left+upper
+PF922,L1,4*,left+upper+reverse
+PF923,L1,4*,left+upper+reverse
+PF924,L1,4*,left+upper
+PF925,L1,4*,left+right+upper+reverse
+PF926,L1,4*,left+upper
+PF927,L1,4*,left+right+upper+reverse
+PF928,L1,4*,left+right+upper+reverse
+PF929,L1,4*,left+upper
+PF930,L1,4*,left+upper+reverse
+PF931,L1,4*,left+upper+reverse
+PF932,L1,4*,left+upper+reverse
+PF933,L1,4*,left+upper
+PF934,L1,4*,left+upper+reverse
+PF935,L1,4*,left+upper
+PF936,L1,4*,left+upper+reverse
+PF937,L1,981*,left+upper+reverse
+PF939,L1,1*,left+right+reverse
+PF940,L1,1*,left+right+reverse
+PF941,L1,1*,left+right+upper+reverse
+PF942,L1,1*,left+right+upper+reverse
+PF943,L1,1*,left+right+reverse
+PF944,L1,1*,left+right+reverse
+PF946,L1,1*,left+right+reverse
+PF947,L1,1*,left+upper
+PF948,L1,1*,left+right+reverse
+PF949,L1,1*,left+reverse
+PF950,L1,1*,left+right+reverse
+PF951,L1,1*,left+right+reverse
+PF952,L1,1*,left+right
+PF953,L1,1*,left+right+upper+reverse
+PF954,L1,1*,left+right+upper+reverse
+PF955,L1,1*,left+right+upper+reverse
+PF956,L1,1*,left+right+upper+reverse
+PF957,L1,1*,left+right+reverse
+PF958,L1,1*,left+right+reverse
+PF959,L1,1*,left+right+reverse
+PF960,L1,1*,left+right+reverse
+PF961,L1,1*,left+obverse+reverse
+PF962,L1,32*,left
+PF965,L1,30,left+right+upper+reverse
+PF969,L1,164*,left+upper
+PF970,L1,164*,left+upper
+PF971,L1,248 249,left reverse
+PF972,L1,5 54*,left upper
+PF976,L1,6,left
+PF977,L1,112 6,left reverse
+PF978,L1,112 6,left reverse
+PF979,L1,112 6,left reverse
+PF980,L1,112 6,left upper
+PF981,L1,1654 985,left upper+reverse
+PF983,L1,1*,left+right+upper+reverse
+PF984,L1,32* 42,left upper+reverse
+PF985,L1,32*,left+reverse
+PF986,L1,32* 986,left reverse
+PF987,L1,1*,left+reverse
+PF988,L1,1*,left+right+reverse
+PF989,L1,32*,left+upper
+PF990,L1,32*,left+upper+reverse
+PF991,L1,32* 42,left upper+reverse
+PF993,L1,981*,left
+PF995,L2,990,left+upper+reverse
+PF996,L2,43*,left+reverse
+PF997,L2,991,left+upper
+PF1000,L2,2,left+reverse
+PF1001,L2,2,left+reverse
+PF1004,L2,294,left+reverse
+PF1005,L2,294,left+reverse
+PF1010,L2,157 996,left upper
+PF1012,L2,981*,left+upper+reverse
+PF1013,L2,221 86,left upper+reverse
+PF1014,L2,221 86,left reverse
+PF1015,L2,221 86,left reverse
+PF1017,L2,1000 33,left reverse
+PF1018,L2,1002 1003,left reverse
+PF1019,L2,273s 54*,left upper
+PF1021,L2,5 54*,left reverse
+PF1022,L2,4*,left+right+upper
+PF1026,L2,1*,left+right+upper
+PF1027,L2,677*,upper+reverse
+PF1028,L2,36*,left+upper+reverse
+PF1031,L2,112 6,left reverse
+PF1032,L2,222 6,left reverse
+PF1037,L2,54*,left+reverse
+PF1040,L2,1015 1016,left reverse
+PF1041,L2,36*,left+upper+reverse
+PF1045,L2,1017,upper
+PF1046,L2,1018 21,left reverse
+PF1047,L3,1020 970,left reverse
+PF1048,L3,1022 1023,left upper+reverse
+PF1049,L3,2,left+reverse
+PF1050,L3,2,left+reverse
+PF1051,L3,2,left+reverse
+PF1052,L3,2,left+upper+reverse
+PF1053,L3,2,left+upper
+PF1055,L3,2,left+reverse
+PF1056,L3,2,left+upper
+PF1057,L3,2,left+reverse
+PF1058,L3,20 212,left reverse
+PF1059,L3,1025* 1026 1680,left reverse upper
+PF1060,L3,1027s 33,left reverse
+PF1062,L3,1030 152,left reverse
+PF1065,L3,2,left+reverse
+PF1067,L3,2,left+reverse
+PF1068,L3,2,left+reverse
+PF1069,L3,2,left+upper
+PF1070,L3,2,left+upper
+PF1071,L3,2,left+upper
+PF1072,L3,2,left
+PF1073,L3,2,left
+PF1076,L3,36*,left+reverse
+PF1081,L3,10 1036s,left reverse
+PF1090,M,1045 177 89,left reverse reverse
+PF1092,M,1048s 206 95,left left upper
+PF1093,M,1051 34,left reverse
+PF1094,M,1052 152,left upper
+PF1095,M,1053 18,left reverse
+PF1096,M,1054 18,left reverse
+PF1097,M,1181 264 265 266*,left left right+obverse upper
+PF1100,M,196 64*,left reverse
+PF1102,M,1693s 29,left reverse
+PF1105,M,1063s 193 312,left right+upper upper
+PF1106,M,778,left+reverse
+PF1112,M,1181 264 265 266*,left left right upper
+PF1113,M,1045 177 628,left reverse upper+reverse
+PF1114,M,1071 1072 17,left reverse reverse
+PF1116,M,152 308,left right+upper
+PF1117,M,152 308,left right+upper
+PF1118,M,1030 152,left upper
+PF1120,M,1076 1666 266*,left+upper reverse reverse
+PF1123,M,1077 1648,left upper+reverse
+PF1125,M,101 276 80,left reverse reverse
+PF1126,M,101 276 80,left reverse upper
+PF1128,M,211 64*,left upper
+PF1129,M,1081 19 22,left reverse reverse
+PF1131,M,1083 1084* 1085,left reverse upper
+PF1133,M,1*,left+upper+reverse
+PF1134,M,1*,left+right+reverse
+PF1135,M,1*,left+upper
+PF1136,M,1*,left+right+upper+reverse
+PF1137,M,1*,left+right
+PF1139,M,1090 95,left upper+bottom+reverse
+PF1140,M,1091 1092 193 312,left reverse right upper
+PF1149,M,1094 67,bottom+reverse left
+PF1150,M,1*,left+right+upper+reverse
+PF1151,M,1*,left+upper+reverse
+PF1153,M,1097 33,left reverse
+PF1154,M,17 189,left reverse
+PF1155,M,17 189,left reverse
+PF1156,M,1098 17,left reverse
+PF1158,M,1099,left+reverse
+PF1161,M,105s 114,left reverse
+PF1162,M,105s 114 130 224,left reverse reverse right+upper
+PF1164,M,1101 1102 130,left reverse upper
+PF1165,M,236 945,left upper+reverse
+PF1167,M,225 41,left reverse
+PF1170,M,10 1107,left reverse
+PF1176,M,1116 1117,left reverse
+PF1177,M,1060 1119 849,left reverse reverse
+PF1178,M,1121s 1122,left+reverse left+reverse
+PF1179,M,1123,left+upper+reverse
+PF1180,M,6,left
+PF1181,M,184 54*,left reverse
+PF1186,M,33 706*,left reverse
+PF1187,M,2,left+upper+reverse
+PF1188,M,2,left+upper
+PF1189,M,2,left+reverse
+PF1190,M,1121s 1122,left+reverse left+reverse
+PF1192,M,1134s 1135,left reverse
+PF1198,M,1142 1143,left upper+reverse
+PF1199,M,10 1036s,left reverse
+PF1200,N,1146 184,left reverse
+PF1206,N,105s 114 224,left reverse upper
+PF1209,N,1155 1156,left upper+reverse
+PF1212,N,1076 1159s,left upper+reverse
+PF1215,N,101 1044 80,left reverse upper
+PF1217,N,1164 1165 1166 1167,left reverse reverse upper
+PF1219,N,1097 33,left reverse
+PF1220,N,1173 64*,left reverse
+PF1223,N,36*,left+reverse
+PF1226,N,1155 261*,left reverse
+PF1227,N,1101 1102 130,left reverse reverse
+PF1228,N,1181 265,left upper+reverse
+PF1229,N,64*,left+upper
+PF1230,N,301 302 303,left reverse upper+reverse
+PF1231,N,301 302 303,left reverse upper+reverse
+PF1234,N,1142 1184 95,left reverse reverse
+PF1237,N,196 64*,left reverse
+PF1246,P,1188 5,left right+upper
+PF1247,P,1189 18,left reverse
+PF1248,P,1190 24,left reverse
+PF1249,P,1191 162,left reverse
+PF1251,P,1193 138,left reverse
+PF1253,P,536 89,left reverse
+PF1254,P,39s,left
+PF1256,P,1658 732,left right+upper
+PF1261,P,1202 18,left reverse
+PF1262,P,1204 21,left reverse
+PF1266,P,43*,left+reverse
+PF1267,P,43*,left+reverse
+PF1270,P,1211 67,left reverse
+PF1275,P,1217s,left
+PF1276,P,1217s 201,left reverse
+PF1282,P,1227*,left+upper+bottom+reverse
+PF1290,Q,187s 26,left upper
+PF1291,Q,1236 26,left reverse
+PF1292,Q,1237s 26,left upper
+PF1293,Q,1238 26,left upper
+PF1294,Q,1239 26,left reverse
+PF1296,Q,1242s 26,left upper
+PF1297,Q,1243 26,left reverse
+PF1300,Q,1246 26,left reverse
+PF1301,Q,26,left
+PF1304,Q,1249 26,left reverse
+PF1305,Q,1250s 26,left upper
+PF1309,Q,10 1254,left reverse
+PF1310,Q,10 1255s,left reverse
+PF1311,Q,10 1256,left reverse
+PF1315,Q,1260s 55,left reverse
+PF1316,Q,1261s 49 55,left reverse upper
+PF1317,Q,33 49,left obverse
+PF1318,Q,49 84,left reverse
+PF1320,Q,1264s 23,left upper
+PF1324,Q,1684 23,left reverse
+PF1333,Q,4*,upper+reverse
+PF1335,Q,1278s 132,left reverse
+PF1336,Q,1280 132,left reverse
+PF1341,Q,1285 21,left reverse
+PF1342,Q,1286 21,left reverse
+PF1359,Q,1289s 33,left upper
+PF1361,Q,10 1290s,left reverse
+PF1365,Q,10 1689,left reverse
+PF1366,Q,10 1292s,left upper
+PF1368,Q,1293 95,left upper
+PF1374,Q,1297 18,left reverse
+PF1375,Q,1298 18,left reverse
+PF1376,Q,1292s 18,left reverse
+PF1377,Q,18 223,left reverse
+PF1378,Q,1300,left+reverse
+PF1379,Q,1302s 18,left reverse
+PF1381,Q,18 295,left obverse+reverse
+PF1382,Q,109 295,left reverse
+PF1384,Q,1307 24,left reverse
+PF1385,Q,1308* 24,left left+upper+reverse
+PF1386,Q,1309s 18,left reverse
+PF1389,Q,1312s 24,left reverse
+PF1390,Q,1313s 24,left reverse
+PF1392,Q,1314s 18,left reverse
+PF1393,Q,1315s 24,left obverse
+PF1394,Q,1316 24,left reverse
+PF1401,Q,10 251,left reverse
+PF1403,Q,1320,reverse
+PF1404,Q,1321s 201,left reverse
+PF1405,Q,1322 138,left upper
+PF1409,Q,1325 5,left upper
+PF1410,Q,1660s 58,left reverse
+PF1431,Q,1327 33,left obverse
+PF1441,Q,1333s 29,left upper
+PF1451,Q,10 1346,left reverse
+PF1452,Q,1347s 33,left upper
+PF1461,Q,10,left
+PF1462,Q,10 1359,left upper
+PF1464,Q,1362 37,left reverse
+PF1468,Q,1367s,reverse
+PF1474,Q,10 1371,left reverse
+PF1476,Q,109 1373,left reverse
+PF1477,Q,10 298s,left reverse
+PF1478,Q,10 1374,left reverse
+PF1481,Q,1379 33,left reverse
+PF1485,Q,10 1382,left reverse
+PF1487,Q,33 853,left reverse
+PF1489,Q,109 1386s,left upper
+PF1490,Q,1387 23,left reverse
+PF1491,Q,109 219,left reverse
+PF1493,Q,10 1390s,left reverse
+PF1495,Q,1393s 95,left reverse
+PF1496,Q,10 1394s,left reverse
+PF1499,Q,10 1396 1690,left reverse reverse
+PF1506,Q,109 1402s,left reverse
+PF1507,Q,10 270s,left reverse
+PF1510,Q,1406 56,left reverse
+PF1515,Q,1411s 33,left obverse
+PF1519,Q,10 1414s,left reverse
+PF1520,Q,10 1415,left reverse
+PF1522,Q,10 1418,left upper
+PF1523,Q,10 1419,left reverse
+PF1524,Q,1420 33,left reverse
+PF1531,Q,132 1426s,left reverse
+PF1532,Q,1428s 40,left reverse
+PF1533,Q,139s 40,left reverse
+PF1534,Q,10 270s,left reverse
+PF1539,Q,298s 56,left reverse
+PF1541,Q,109 146,left reverse
+PF1543,Q,1434s 201,left reverse
+PF1546,Q,1437s 1438,left obverse
+PF1549,Q,1440 250,left upper+reverse
+PF1550,Q,213 940,left reverse
+PF1556,Q,49,upper+reverse
+PF1557,Q,1442 17,left upper+reverse
+PF1558,Q,17 49,left reverse
+PF1562,Q,1444 17,left reverse
+PF1563,Q,1445s 17,left reverse
+PF1564,Q,1446s 17,left reverse
+PF1565,Q,1447 17,left reverse
+PF1574,Q,107 1458,left reverse
+PF1575,Q,1459 18,left reverse
+PF1576,Q,139s 40,left reverse
+PF1577,Q,1460 17,left reverse
+PF1579,Q,1463s 1464,left reverse
+PF1580,R,1465,left+upper+reverse
+PF1582,R,98*,left+right+upper+reverse
+PF1583,R,98*,left+right+upper
+PF1584,R,98*,left+bottom+reverse
+PF1585,R,1466,left+reverse
+PF1586,R,1467 89,left right+reverse
+PF1587,R,6 971,left reverse
+PF1594,R,30,left+upper+reverse
+PF1596,R,1475 84,left reverse
+PF1597,R,64*,left+upper
+PF1603,R,1480,left+reverse
+PF1605,R,2,left+reverse
+PF1606,R,2,left+reverse
+PF1607,R,117 1483,left reverse
+PF1608,R,1485 80,left reverse
+PF1609,R,1486 20,left reverse
+PF1610,R,20 212,left reverse
+PF1611,R,98*,left+upper
+PF1612,R,36*,left+reverse
+PF1613,R,36*,left+reverse
+PF1614,R,1489 1490,left reverse
+PF1616,R,280 281 282,left reverse reverse
+PF1617,R,280 281 282,left reverse reverse
+PF1621,R,1498s 52,left reverse
+PF1624,R,1501 61,left reverse
+PF1628,R,205s 80,left reverse
+PF1629,R,205s 80,left reverse
+PF1630,R,263 309,left reverse
+PF1631,R,263 309,left reverse
+PF1632,R,125 1505,left reverse
+PF1634,R,220 67,left reverse
+PF1639,S1,32*,left+upper+reverse
+PF1640,S1,30,left+upper
+PF1641,S1,248 249,left reverse
+PF1642,S1,222 6,left reverse
+PF1650,S1,52 62,left upper+reverse
+PF1651,S1,2,left+reverse
+PF1653,S1,1514 24,left reverse
+PF1660,S1,30,left+upper+reverse
+PF1661,S1,247 6,left reverse
+PF1662,S1,6,left
+PF1667,S1,1519 168,left upper+reverse
+PF1668,S1,43*,left+reverse
+PF1674,S1,112 6,left upper+reverse
+PF1675,S1,247 6,left upper
+PF1677,S1,21 231,left upper+reverse
+PF1681,S1,2,left+reverse
+PF1682,S1,243 59,left upper+reverse
+PF1683,S1,243 59,left right+upper
+PF1685,S1,18 68,left upper+reverse
+PF1686,S1,1527 1528,left upper+reverse
+PF1687,S1,63,left+reverse
+PF1688,S1,63,upper+reverse
+PF1689,S1,256 63,left upper+reverse
+PF1690,S1,256 63,left right+upper
+PF1691,S1,272* 63,left upper+reverse
+PF1695,S1,272* 63,left upper+reverse
+PF1698,S1,202 246,left upper+reverse
+PF1699,S1,2,left
+PF1700,S1,2,left+obverse
+PF1701,S1,243,left+upper+reverse
+PF1702,S1,1531 80,left reverse
+PF1703,S1,21 231,left upper+reverse
+PF1704,S1,26 289*s,left upper+reverse
+PF1709,S1,2,left+reverse
+PF1710,S1,248 249,left reverse
+PF1713,S1,43*,left+reverse
+PF1715,S1,2,left+upper+reverse
+PF1716,S1,2,left
+PF1720,S1,30,left+upper
+PF1721,S1,30,left+upper
+PF1723,S1,1535 5,left reverse
+PF1727,S1,222 6,left reverse
+PF1728,S1,6,left
+PF1731,S1,6,left
+PF1732,S1,6,left
+PF1733,S1,35* 67,left reverse
+PF1734,S1,32* 42,left upper+reverse
+PF1735,S1,1541 18,left reverse
+PF1743,S1,247 6,left reverse
+PF1744,S1,222 6,left reverse
+PF1747,S1,15 29,left reverse
+PF1748,S1,2,left+reverse
+PF1750,S1,43*,left+reverse
+PF1759,S2,1545s 32*,left upper+reverse
+PF1761,S2,222 6,left reverse
+PF1762,S2,222 6,left reverse
+PF1763,S2,1546 6,left reverse
+PF1764,S2,17 188*,left obverse
+PF1765,S2,1547 33,left reverse
+PF1767,S2,52 62,left upper+reverse
+PF1768,S2,1548 52 62,left reverse upper
+PF1769,S2,1550 1551,left reverse
+PF1770,S2,15 29,left reverse
+PF1771,S2,1552s 80,left reverse
+PF1776,S2,1556 6,left reverse
+PF1778,S2,1558 33,left obverse
+PF1780,S3,1560 17,left reverse
+PF1783,S3,1562 26,left upper
+PF1785,S3,289*s 33,left upper+reverse
+PF1786,S3,311 33,left upper
+PF1788,T,9*,left+right+upper+reverse
+PF1789,T,9*,left+upper
+PF1790,T,9*,left+right+upper
+PF1791,T,9*,left+upper
+PF1792,T,9*,left+right+upper+reverse
+PF1793,T,9*,left+right+upper
+PF1794,T,9*,left+right
+PF1795,T,9*,left+right+upper
+PF1796,T,9*,left+right+upper
+PF1797,T,9*,left+right+upper+reverse
+PF1798,T,16*,left
+PF1799,T,16*,left+right
+PF1800,T,16*,left
+PF1801,T,9*,left+right+upper
+PF1802,T,16*,left+right+reverse
+PF1803,T,16*,left+right+upper+reverse
+PF1804,T,16*,left+right+upper
+PF1805,T,16*,left
+PF1806,T,16*,left+right
+PF1807,T,16*,left+right
+PF1808,T,16*,left+right
+PF1809,T,16*,left+right
+PF1810,T,16*,left+right+upper
+PF1835,T,38,left+upper+obverse+reverse
+PF1836,T,38,left+upper+reverse
+PF1837,T,38,left+upper+reverse
+PF1838,T,38,left+right+upper+reverse
+PF1839,T,38,left+right+upper+reverse
+PF1845,T,2,left+reverse
+PF1846,T,2,left+reverse
+PF1847,T,2,left+reverse
+PF1848,T,2,left+reverse
+PF1850,T,20 53,left reverse
+PF1851,T,20 53,left reverse
+PF1852,T,1566*,left+upper
+PF1858,T,57*,right
+PF1940,V,120,left
+PF1943,V,120,reverse
+PF1948,V,79,right
+PF1951,V,152 1585,left reverse
+PF1965,W,120,left+upper
+PF1986,W,108* 513,left right
+PF1987,W,1591 1662 513,left reverse right+upper+obverse
+PF2001,W,120,left+reverse
+PF2003,W,57*,reverse
+PF2013,W,120,left
+PF2015,B,58 59,left reverse
+PF2020,C1,1597 1598,left reverse
+PF2025,C4,9*,left+right+upper+obverse
+PF2027,D,284*,left+reverse
+PF2034,J,7*,left+upper+bottom+reverse
+PF2035,J,38,left+upper+reverse
+PF2040,L1,1*,left+upper+reverse
+PF2041,L1,4*,left+upper
+PF2042,L1,248 249,left reverse
+PF2043,L1,32*,left+upper+reverse
+PF2050,Q,1612 1613,left reverse
+PF2059,R,1342 1624s,left obverse
+PF2061,S1,1626s 33,left reverse
+PF2063,S1,1627 62,left upper+reverse
+PF2064,S1,272* 63,left upper+reverse
+PF2066,S1,1630 1631,left upper+reverse
+PF2067,T,16*,left+upper
+PF2068,T,16*,left
+PF2070,T,1632*,left+right+upper+obverse
+PF2075,W,120,upper+reverse
+PF2085,W,12b 1637*,reverse reverse
